@@ -1,83 +1,139 @@
 {
   "_readme": "日本のバスケットボール関連ニュース。scripts/import-basket.mjs が news-sources.json のRSSから毎日集めます。",
-  "updatedAt": "2026-11-28T01:35:33.707Z",
+  "updatedAt": "2026-11-28T23:54:05.741Z",
   "items": [
     {
-      "title": "【バスケ天皇杯】ファイナルラウンド見どころ！ 東山高やB.PREMIER勢が激突(月刊バスケットボール)",
-      "url": "https://news.yahoo.co.jp/articles/a251f79b5adf5a9fea5947788e09d51b8abc5213",
-      "ts": 1795826649000,
-      "date": "2026-11-28",
-      "source": "Yahoo!ニュース(スポーツ)"
+      "title": "『U18日清食品トップリーグ2026 Div.2 グループE』(男子)は報徳学園が全勝優勝、初の「Div.1」を目指し地元開催の入替戦へ",
+      "url": "https://basket-count.com/article/detail/280532",
+      "ts": 1795906822000,
+      "date": "2026-11-29",
+      "source": "バスケットカウント"
     },
     {
-      "title": "「ウォーカーが欲しい」ドンチッチ、ケスラー獲得を球団に直談判していたことを明かす",
-      "url": "https://basketballking.jp/news/world/20261128/645481.html",
-      "ts": 1795824141000,
-      "date": "2026-11-28",
+      "title": "バスケ日本代表、カタール戦ロスター発表…初戦レバノン戦と同じ12名、勝てば自力でW杯決定",
+      "url": "https://basketballking.jp/news/japan/20261129/645639.html",
+      "ts": 1795894315000,
+      "date": "2026-11-29",
       "source": "バスケットボールキング"
     },
     {
-      "title": "主力離脱が続くウルブズで奮起するマクダニエルズ…HC「オールスターレベル」と絶賛",
-      "url": "https://basketballking.jp/news/world/20261128/645475.html",
-      "ts": 1795822249000,
-      "date": "2026-11-28",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "NBAカップ予選突破を狙うブレイザーズに痛手…リラードが右ふくらはぎの張りで欠場",
-      "url": "https://basketballking.jp/news/world/20261128/645471.html",
-      "ts": 1795820390000,
+      "title": "【11月29日】バスケ男子日本代表カタール戦｜放送配信・メンバー・試合情報",
+      "url": "https://basketballking.jp/news/japan/20261128/645630.html",
+      "ts": 1795862707000,
       "date": "2026-11-28",
       "source": "バスケットボールキング"
     },
     {
-      "title": "レブロンが新天地で初のトリプルダブル…ヒーローになぞらえた発言にマクシーも反応",
-      "url": "https://basketballking.jp/news/world/20261127/645465.html",
-      "ts": 1795789514000,
-      "date": "2026-11-27",
+      "title": "NBAカップのグループステージが終了…西はマブス、東はピストンズが首位通過",
+      "url": "https://basketballking.jp/news/world/20261128/645540.html",
+      "ts": 1795862576000,
+      "date": "2026-11-28",
       "source": "バスケットボールキング"
     },
     {
-      "title": "NBAカップ、西地区グループCが大混戦…レイカーズら4チームの進出条件とは",
-      "url": "https://basketballking.jp/news/world/20261127/645461.html",
-      "ts": 1795788233000,
-      "date": "2026-11-27",
+      "title": "デュラントも『GTA6』に夢中…NBAで最もゲームの世界に適応しそうな選手も挙げる",
+      "url": "https://basketballking.jp/news/world/20261128/645343.html",
+      "ts": 1795859422000,
+      "date": "2026-11-28",
       "source": "バスケットボールキング"
     },
     {
-      "title": "プレーそっちのけで口論激化…デュラントとブルックスが試合後にそれぞれの見解を語る",
-      "url": "https://basketballking.jp/news/world/20261127/645457.html",
-      "ts": 1795786750000,
-      "date": "2026-11-27",
+      "title": "NBAカップ準々決勝の進出チームが決定…西のワイルドカード争いはスパーズに軍配",
+      "url": "https://basketballking.jp/news/world/20261128/645554.html",
+      "ts": 1795857585000,
+      "date": "2026-11-28",
       "source": "バスケットボールキング"
     },
     {
-      "title": "東京SRがプレドラフトワークアウトの実施発表…2年連続で“クラブ独自の取り組み”、指名順は10位に決定",
-      "url": "https://basketballking.jp/news/japan/20261127/645449.html",
-      "ts": 1795778482000,
-      "date": "2026-11-27",
+      "title": "【NBA】レイカーズのルカ・ドンチッチがスパーズに敗れた直後にファンと小競り合い「いらないと言われたから取り戻しただけ」",
+      "url": "https://basket-count.com/article/detail/280517",
+      "ts": 1795856641000,
+      "date": "2026-11-28",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "「35歳までは必ずやる」と決めていたベテランが、その先に見据えるもの…東京サンロッカーズ・田中大貴が語るキオクとミライ【TOBI»RUSH】",
+      "url": "https://basketballking.jp/news/tobirush/20261128/645171.html",
+      "ts": 1795856436000,
+      "date": "2026-11-28",
       "source": "バスケットボールキング"
     },
     {
-      "title": "「次のカタール戦で勝って決めたい」日本代表の齋藤拓実が10得点8アシストでW杯出場王手に導く",
-      "url": "https://basketballking.jp/news/japan/20261127/645436.html",
-      "ts": 1795771644000,
-      "date": "2026-11-27",
+      "title": "最新版MVPランキングが公開…リーグベストの平均36.3得点を残すドンチッチが首位を堅持",
+      "url": "https://basketballking.jp/news/world/20261128/645485.html",
+      "ts": 1795855197000,
+      "date": "2026-11-28",
       "source": "バスケットボールキング"
     },
     {
-      "title": "レブロンがついに選外？…ESPNが“早すぎる”NBAオールスター選出予想を公開",
-      "url": "https://basketballking.jp/news/world/20261127/644884.html",
-      "ts": 1795769418000,
-      "date": "2026-11-27",
+      "title": "【NBA】NBAカップ準々決勝進出を決めたセブンティシクサーズ、ロケッツ戦はレブロン、エンビード、ブラウンの主力3選手が欠場へ",
+      "url": "https://basket-count.com/article/detail/280507",
+      "ts": 1795854991000,
+      "date": "2026-11-28",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "NBA 八村塁 14得点もチームは1点差で敗れ6連敗",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261128de82995",
+      "ts": 1795854819000,
+      "date": "2026-11-28",
+      "source": "NHKニュース(スポーツ)"
+    },
+    {
+      "title": "佐藤雅「しっかりと楽しみながらプレーしたい」酒田南（山形県）",
+      "url": "https://basket-count.com/article/detail/280501",
+      "ts": 1795852825000,
+      "date": "2026-11-28",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "早稲田大学の三浦健一が最後のインカレへ決意…「いい意味で大黒柱になれたら」",
+      "url": "https://basketballking.jp/news/world/20261128/645549.html",
+      "ts": 1795848850000,
+      "date": "2026-11-28",
       "source": "バスケットボールキング"
     },
     {
-      "title": "三重が佐藤凰臥と契約…16歳でスペイン挑戦の有望株、GM期待「日本バスケ界の宝とも言える逸材」",
-      "url": "https://basketballking.jp/news/japan/20261127/645375.html",
-      "ts": 1795768467000,
-      "date": "2026-11-27",
+      "title": "ブラジルが終盤の競り合い制しアメリカに逆転勝利…予選成績は7勝2敗",
+      "url": "https://basketballking.jp/news/world/20261128/645526.html",
+      "ts": 1795847329000,
+      "date": "2026-11-28",
       "source": "バスケットボールキング"
+    },
+    {
+      "title": "山本茉莉亜と久保田凛「全国でも通用するようなディフェンスを」龍谷富山（富山県）",
+      "url": "https://basket-count.com/article/detail/280496",
+      "ts": 1795845608000,
+      "date": "2026-11-28",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "東のNBAカップ準々決勝進出チームが決定…“初代MVP”レブロン擁するシクサーズも参戦",
+      "url": "https://basketballking.jp/news/world/20261128/645510.html",
+      "ts": 1795844250000,
+      "date": "2026-11-28",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "倉林まのか「結果で恩返しがしたい」埼玉栄（埼玉県）",
+      "url": "https://basket-count.com/article/detail/280483",
+      "ts": 1795835743000,
+      "date": "2026-11-28",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "【NBA】腹斜筋の負傷により離脱中のウォリアーズのステフィン・カリーが今後3試合を欠場へ",
+      "url": "https://basket-count.com/article/detail/280489",
+      "ts": 1795834825000,
+      "date": "2026-11-28",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "平川聡得「町の人たちにも喜んでもらえるように」県立海部（徳島県）",
+      "url": "https://basket-count.com/article/detail/280478",
+      "ts": 1795833042000,
+      "date": "2026-11-28",
+      "source": "バスケットカウント"
     },
     {
       "title": "大阪エヴェッサがチュクゥディエベレ・マドゥアバムとの契約を解除「街を代表して戦えたことは私にとって大きな誇り」",
@@ -101,48 +157,6 @@
       "source": "NHKニュース(スポーツ)"
     },
     {
-      "title": "『Bリーグドラフト2027』の全体1位指名を獲得したのは千葉ジェッツ！2位が琉球、3位が佐賀という順番に",
-      "url": "https://basket-count.com/article/detail/280424",
-      "ts": 1795749983000,
-      "date": "2026-11-27",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "【ワールドカップ2027アジア予選】初の先発起用に応えた川真田紘也「勝って、ワールドカップ⾏きを決めましょう！」",
-      "url": "https://basket-count.com/article/detail/280421",
-      "ts": 1795739818000,
-      "date": "2026-11-27",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "【NBA】司令塔のラメロ・ボールが足首負傷で途中退場も、好調ティンバーウルブズはサンダーを破りNBAカップ3連勝",
-      "url": "https://basket-count.com/article/detail/280414",
-      "ts": 1795734015000,
-      "date": "2026-11-27",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "【ワールドカップ2027アジア予選】それぞれが役割を果たした男子日本代表、全員バスケで14点差を覆しレバノンに逆転勝利",
-      "url": "https://basket-count.com/article/detail/280409",
-      "ts": 1795726218000,
-      "date": "2026-11-27",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "【ワールドカップ2027アジア予選】渡邊不在のレバノン戦、ステップアップに期待の吉井裕鷹「リバウンドの助けをしないといけない」",
-      "url": "https://basket-count.com/article/detail/280400",
-      "ts": 1795683737000,
-      "date": "2026-11-26",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "FE名古屋がホームアリーナとして使用する、収容人数1万人規模の多目的アリーナの名称が『LaLa arena NAGOYA』に決定",
-      "url": "https://basket-count.com/article/detail/280391",
-      "ts": 1795676398000,
-      "date": "2026-11-26",
-      "source": "バスケットカウント"
-    },
-    {
       "title": "NBA 八村塁 14得点もチームは5連敗",
       "url": "https://news.web.nhk/newsweb/na/nd-20261126de81787",
       "ts": 1795673100000,
@@ -150,31 +164,10 @@
       "source": "NHKニュース(スポーツ)"
     },
     {
-      "title": "八村塁が正月特番『新春ドリームバトル2027 木梨憲武のスポーツKING！』に初参戦、高難易度のシュート対決に挑む",
-      "url": "https://basket-count.com/article/detail/280358",
-      "ts": 1795668020000,
-      "date": "2026-11-26",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "【NBA】クリッパーズの八村塁はチーム最長の出場時間で14得点12リバウンドもチームは敗戦、NBAカップグループステージ敗退が濃厚に",
-      "url": "https://basket-count.com/article/detail/280338",
-      "ts": 1795664343000,
-      "date": "2026-11-26",
-      "source": "バスケットカウント"
-    },
-    {
       "title": "NBA 八村塁 19得点もチームは4連敗",
       "url": "https://news.web.nhk/newsweb/na/nd-20261124de80523",
       "ts": 1795497480000,
       "date": "2026-11-24",
-      "source": "NHKニュース(スポーツ)"
-    },
-    {
-      "title": "NBA クリッパーズ 八村塁19得点も 3連敗",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261122de79978",
-      "ts": 1795337520000,
-      "date": "2026-11-22",
       "source": "NHKニュース(スポーツ)"
     }
   ],
