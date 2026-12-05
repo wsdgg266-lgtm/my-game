@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#3b82c4">
+<title>さんぽクエスト</title>
+<meta name="description" content="あるいた道のまわりだけ地図のきりが晴れていく、お散歩冒険アプリ。歩いた歩数で勇者がレベルアップ!小学3〜5年生向け。">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="../vendor/leaflet/leaflet.css">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  :root{
+    --bg:#f4efe1; --card:#fffdf7; --ink:#2f2a3a; --sub:#7d7466; --line:#e4dac5;
+    --accent:#3b82c4; --accent-d:#2a5f92; --go:#2fa36b; --go-d:#1f7a4f; --gold:#f2b632; --gold-d:#c48a12; --ng:#e8574b;
+    --top: env(safe-area-inset-top); --bot: env(safe-area-inset-bottom);
+    --left: env(safe-area-inset-left); --right: env(safe-area-inset-right);
+  }
+  html,body{ width:100%; height:100%; overflow:hidden; background:var(--bg); color:var(--ink);
+    font-family:'Hiragino Maru Gothic ProN','Hiragino Maru Gothic Pro','BIZ UDPGothic','Yu Gothic',sans-serif;
+    -webkit-user-select:none; user-select:none; position:fixed; overscroll-behavior:none; -webkit-touch-callout:none; }
+  button{ font:inherit; color:inherit; background:none; border:none; cursor:pointer; touch-action:manipulation; }
+  input,select{ font:inherit; -webkit-user-select:text; user-select:text; }
+  rt{ font-size:.5em; }
+  .screen{ position:absolute; inset:0; display:none; flex-direction:column; align-items:center;
+    padding:calc(var(--top) + 8px) calc(var(--right) + 14px) calc(var(--bot) + 12px) calc(var(--left) + 14px); overflow-y:auto; -webkit-overflow-scrolling:touch; }
+  .screen.on{ display:flex; }
+  .screen.full{ padding:0; overflow:hidden; }
+  .wrap{ width:100%; max-width:520px; display:flex; flex-direction:column; gap:12px; flex:1; }
+  .hero svg, .icon svg{ width:100%; height:100%; display:block; }
+  .spk{ animation:tw 1.6s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+  @keyframes tw{ 0%,100%{ opacity:0; transform:scale(.3);} 50%{ opacity:1; transform:scale(1);} }
+  .glow{ animation:glow 2.2s ease-in-out infinite; }
+  @keyframes glow{ 0%,100%{ opacity:.55;} 50%{ opacity:1;} }
+
+  .btn{ display:flex; align-items:center; justify-content:center; gap:8px; min-height:60px; border-radius:18px; padding:10px 20px;
+    font-size:21px; font-weight:bold; color:#fff; background:var(--accent); box-shadow:0 5px 0 var(--accent-d); }
+  .btn:active{ transform:translateY(4px); box-shadow:0 1px 0 var(--accent-d); }
+  .btn.go{ background:var(--go); box-shadow:0 5px 0 var(--go-d); }
+  .btn.go:active{ box-shadow:0 1px 0 var(--go-d); }
+  .btn.gold{ background:var(--gold); box-shadow:0 5px 0 var(--gold-d); color:#4a3200; }
+  .btn.gold:active{ box-shadow:0 1px 0 var(--gold-d); }
+  .btn.sub{ background:#fff; color:var(--ink); box-shadow:0 5px 0 var(--line); border:2px solid var(--line); }
+  .btn.sub:active{ box-shadow:0 1px 0 var(--line); }
+  .btn.ng{ background:var(--ng); box-shadow:0 5px 0 #b43a30; }
+  .btn.small{ min-height:48px; font-size:17px; padding:6px 14px; border-radius:14px; }
+  .btn.big{ min-height:76px; font-size:26px; border-radius:22px; }
+  .btn:disabled{ opacity:.4; transform:none; }
+  .card{ background:var(--card); border:2px solid var(--line); border-radius:18px; padding:14px; }
+  .row{ display:flex; gap:10px; align-items:center; }
+  .grow{ flex:1; }
+  .center{ text-align:center; }
+  .sub-t{ color:var(--sub); font-size:14px; }
+  h1{ font-size:24px; }
+  h2{ font-size:20px; }
+  .bar{ height:14px; border-radius:7px; background:#e9e1cf; overflow:hidden; border:2px solid #d8ccb2; }
+  .bar > i{ display:block; height:100%; background:linear-gradient(#7fd06b,#3fa34d); border-radius:5px; transition:width .4s; }
+  .bar.gold > i{ background:linear-gradient(#ffe07a,#f2b632); }
+  .topbar{ display:flex; align-items:center; gap:8px; min-height:48px; }
+  .topbar h1{ flex:1; font-size:22px; }
+  .back{ min-width:48px; min-height:48px; font-size:26px; border-radius:14px; background:#fff; border:2px solid var(--line); }
+
+  /* ホーム */
+  .home-title{ font-size:26px; font-weight:900; color:var(--accent-d); letter-spacing:1px; }
+  .parent-btn{ font-size:13px; padding:8px 10px; border-radius:12px; background:#fff; border:2px solid var(--line); color:var(--sub); font-weight:bold; }
+  .hero-box{ display:flex; flex-direction:column; align-items:center; gap:6px; padding:16px 14px 14px;
+    background:radial-gradient(circle at 50% 35%, #fff 0, #fffaf0 45%, #f0e6cf 100%); }
+  .hero-big{ width:150px; height:200px; animation:bob 2.4s ease-in-out infinite; }
+  @keyframes bob{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-6px);} }
+  .hero-name{ font-size:22px; font-weight:900; }
+  .lv{ display:inline-block; background:var(--accent); color:#fff; border-radius:10px; padding:2px 10px; font-weight:900; margin-right:6px; }
+  .cls{ font-size:15px; color:var(--sub); font-weight:bold; }
+  .xpline{ width:100%; max-width:320px; display:flex; flex-direction:column; gap:4px; font-size:14px; color:var(--sub); }
+  .today{ font-size:16px; font-weight:bold; }
+  .today b{ font-size:24px; color:var(--go-d); }
+  .menu{ display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+  .menu button{ background:#fff; border:2px solid var(--line); border-radius:16px; padding:10px 2px; font-weight:bold; font-size:14px;
+    display:flex; flex-direction:column; align-items:center; gap:4px; box-shadow:0 4px 0 var(--line); min-height:72px; }
+  .menu button:active{ transform:translateY(3px); box-shadow:0 1px 0 var(--line); }
+  .menu .em{ font-size:28px; line-height:1; }
+  .notice{ background:#fff4c2; border:2px solid #f0d873; border-radius:14px; padding:10px 12px; font-size:15px; font-weight:bold; }
+  .notice button{ text-decoration:underline; font-weight:bold; color:var(--accent-d); }
+
+  /* 地図 */
+  .mapslot{ position:relative; flex:1; width:100%; min-height:200px; }
+  #mapEl{ position:absolute; inset:0; background:#dfe6ee; }
+  body > #mapEl{ display:none; }
+  .leaflet-container{ font-family:inherit; }
+  .hero-mk{ width:44px; height:58px; filter:drop-shadow(0 2px 2px rgba(0,0,0,.35)); }
+  .hero-mk.walking{ animation:walkbob .5s ease-in-out infinite; }
+  @keyframes walkbob{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-3px);} }
+  .chest-mk{ width:30px; height:28px; filter:drop-shadow(0 2px 2px rgba(0,0,0,.35)); animation:bob 1.6s ease-in-out infinite; }
+  .map-fab{ position:absolute; z-index:800; right:12px; width:52px; height:52px; border-radius:50%; background:#fff; border:2px solid var(--line);
+    font-size:24px; box-shadow:0 3px 6px rgba(0,0,0,.2); }
+  .map-top{ position:absolute; z-index:800; left:10px; right:10px; top:calc(var(--top) + 8px); display:flex; gap:8px; align-items:flex-start; pointer-events:none; }
+  .map-top > *{ pointer-events:auto; }
+  .map-info{ background:rgba(255,253,247,.95); border:2px solid var(--line); border-radius:14px; padding:8px 12px; font-weight:bold; font-size:15px; flex:1; }
+
+  /* おさんぽ中 */
+  #s-walk .banner{ position:absolute; z-index:800; left:10px; right:10px; top:calc(var(--top) + 8px); border-radius:16px; padding:10px 12px; text-align:center;
+    font-size:20px; font-weight:900; box-shadow:0 3px 8px rgba(0,0,0,.2); }
+  .banner.walk{ background:#ffe25c; color:#4a3200; }
+  .banner.stop{ background:#d9f2e3; color:#1f6b45; }
+  .banner.warn{ background:#ffd6d1; color:#9c2a24; }
+  .banner.info{ background:#e3eefb; color:#24539c; }
+  .walk-panel{ background:var(--card); border-top:3px solid var(--line); padding:12px 14px calc(var(--bot) + 12px);
+    display:flex; flex-direction:column; gap:8px; width:100%; }
+  .walk-stats{ display:flex; align-items:baseline; gap:14px; }
+  .walk-steps{ font-size:40px; font-weight:900; color:var(--go-d); line-height:1; }
+  .walk-steps small{ font-size:18px; }
+  .walk-km{ font-size:20px; font-weight:bold; color:var(--sub); }
+  .gauges{ display:grid; grid-template-columns:auto 1fr; gap:6px 10px; align-items:center; font-size:14px; font-weight:bold; color:var(--sub); }
+  .walk-btns{ display:flex; gap:10px; }
+  .walk-btns .btn{ flex:1; }
+  .flash{ position:absolute; z-index:850; left:50%; top:40%; transform:translate(-50%,-50%); background:rgba(47,42,58,.88); color:#fff;
+    padding:12px 18px; border-radius:16px; font-size:20px; font-weight:900; text-align:center; pointer-events:none; opacity:0; transition:opacity .3s; white-space:nowrap; }
+  .flash.on{ opacity:1; }
+
+  /* そうび・ずかん */
+  .equip-hero{ width:132px; height:176px; margin:0 auto; }
+  .tabs{ display:grid; grid-template-columns:repeat(4,1fr); gap:6px; }
+  .tabs button{ background:#fff; border:2px solid var(--line); border-radius:14px; min-height:52px; font-weight:bold; font-size:15px; }
+  .tabs button.on{ background:var(--accent); border-color:var(--accent-d); color:#fff; }
+  .grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+  .cell{ background:#fff; border:2px solid var(--line); border-radius:14px; padding:6px 4px; display:flex; flex-direction:column; align-items:center; gap:2px;
+    font-size:11px; font-weight:bold; text-align:center; line-height:1.3; min-height:96px; position:relative; }
+  .cell .icon{ width:52px; height:52px; }
+  .cell.on{ border-color:var(--go); background:#e6f7ec; box-shadow:0 0 0 2px var(--go) inset; }
+  .cell.none{ color:#b6ab95; }
+  .cell .nm{ display:block; }
+  .cell .st{ color:var(--gold-d); font-size:11px; letter-spacing:-1px; }
+  .r2{ border-color:#8fb8f0; } .r3{ border-color:#f2b632; background:#fffaf0; }
+  .rar{ display:inline-block; font-size:12px; padding:1px 8px; border-radius:8px; font-weight:bold; }
+  .rar.r1{ background:#eee6d6; } .rar.r2{ background:#d6e6ff; color:#24539c; } .rar.r3{ background:#ffe58a; color:#7a5200; }
+  .sec-h{ font-size:17px; font-weight:900; margin-top:4px; }
+
+  /* 日記 */
+  .totals{ display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .totals div{ background:#fff; border:2px solid var(--line); border-radius:14px; padding:8px 10px; font-size:13px; color:var(--sub); font-weight:bold; }
+  .totals b{ display:block; font-size:22px; color:var(--ink); }
+  .cal-head{ display:flex; align-items:center; justify-content:space-between; font-weight:900; font-size:18px; }
+  .cal-head button{ min-width:44px; min-height:44px; font-size:22px; }
+  .cal{ display:grid; grid-template-columns:repeat(7,1fr); gap:4px; text-align:center; font-size:14px; }
+  .cal .wd{ font-size:12px; color:var(--sub); font-weight:bold; }
+  .cal .d{ aspect-ratio:1; border-radius:10px; display:flex; align-items:center; justify-content:center; position:relative; background:#fff; border:1px solid var(--line); }
+  .cal .d.walk{ background:#e6f7ec; border-color:var(--go); font-weight:900; }
+  .cal .d.walk::after{ content:'👣'; position:absolute; font-size:13px; bottom:-2px; right:0; }
+  .cal .d.today{ outline:2px solid var(--accent); }
+  .log-item{ display:flex; align-items:center; gap:10px; background:#fff; border:2px solid var(--line); border-radius:14px; padding:10px 12px; text-align:left; width:100%; }
+  .log-item .date{ font-weight:900; font-size:16px; }
+  .log-item .meta{ font-size:13px; color:var(--sub); }
+
+  /* 設定 */
+  .set-sec{ display:flex; flex-direction:column; gap:10px; }
+  .set-sec h2{ font-size:18px; }
+  .set-sec p, .set-sec li{ font-size:14px; line-height:1.6; }
+  .set-sec ul{ padding-left:20px; }
+  .seg{ display:flex; gap:6px; }
+  .seg button{ flex:1; min-height:48px; border-radius:12px; border:2px solid var(--line); background:#fff; font-weight:bold; }
+  .seg button.on{ background:var(--accent); color:#fff; border-color:var(--accent-d); }
+  .field{ width:100%; min-height:52px; border-radius:12px; border:2px solid var(--line); padding:8px 12px; font-size:20px; background:#fff; }
+
+  /* はじめて */
+  .gender{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .gender button{ background:#fff; border:3px solid var(--line); border-radius:18px; padding:10px; display:flex; flex-direction:column; align-items:center; gap:4px; font-weight:bold; font-size:18px; }
+  .gender button.on{ border-color:var(--accent); background:#e3eefb; }
+  .gender .hero{ width:96px; height:128px; }
+
+  /* モーダル */
+  #modal{ position:fixed; inset:0; z-index:2000; background:rgba(30,25,40,.55); display:none; align-items:center; justify-content:center; padding:20px; }
+  #modal.on{ display:flex; }
+  .mbox{ background:var(--card); border-radius:22px; padding:20px 18px 18px; width:100%; max-width:400px; max-height:90%; overflow-y:auto;
+    display:flex; flex-direction:column; gap:12px; text-align:center; animation:pop .25s ease-out; }
+  @keyframes pop{ from{ transform:scale(.85); opacity:0;} to{ transform:scale(1); opacity:1;} }
+  .mbox h2{ font-size:22px; }
+  .mbox p{ font-size:16px; line-height:1.6; }
+  .mbtns{ display:flex; flex-direction:column; gap:10px; margin-top:4px; }
+  .chest-big{ width:140px; height:132px; margin:0 auto; }
+  .chest-big.shake{ animation:shake .5s ease-in-out infinite; }
+  @keyframes shake{ 0%,100%{ transform:rotate(0);} 25%{ transform:rotate(-6deg);} 75%{ transform:rotate(6deg);} }
+  .item-big{ width:120px; height:120px; margin:0 auto; position:relative; }
+  .shine{ position:relative; }
+  .shine::before{ content:''; position:absolute; inset:-20px; border-radius:50%; background:radial-gradient(circle,#fff6b0 0,rgba(255,246,176,0) 70%); animation:glow 1.5s infinite; z-index:-1; }
+  .shine.rainbow::before{ background:conic-gradient(#ff5a5a,#ffa64d,#ffe14d,#6ad46a,#4da6ff,#9b6bff,#ff5a5a); opacity:.6; filter:blur(10px); animation:spin 3s linear infinite; }
+  @keyframes spin{ to{ transform:rotate(360deg);} }
+  .lvup-hero{ width:140px; height:186px; margin:0 auto; animation:jump .8s ease-out 2; }
+  @keyframes jump{ 0%,100%{ transform:translateY(0);} 40%{ transform:translateY(-24px);} }
+  .lvup-num{ font-size:44px; font-weight:900; color:var(--accent-d); }
+  #toast{ position:fixed; z-index:2100; left:50%; bottom:calc(var(--bot) + 33%); transform:translateX(-50%); background:rgba(47,42,58,.92); color:#fff;
+    padding:10px 18px; border-radius:14px; font-weight:bold; font-size:15px; opacity:0; transition:opacity .3s; pointer-events:none; max-width:90%; text-align:center; }
+  #toast.on{ opacity:1; }
+</style>
+</head>
+<body>
+
+<!-- はじめに(おうちの人へ) -->
+<section class="screen" id="s-intro"><div class="wrap">
+  <div class="center" style="margin-top:12px"><div class="home-title">さんぽクエスト</div></div>
+  <div class="hero center" id="introHero" style="width:120px;height:160px;margin:0 auto"></div>
+  <div class="card set-sec">
+    <h2>おうちの人へ</h2>
+    <ul>
+      <li>お散歩した道のまわりだけ、地図の「きり」が晴れていくアプリです。歩数で勇者がレベルアップします。</li>
+      <li><b>アプリを開いて、画面をつけている間だけ</b>記録します。お散歩中はアプリを表示したままにしてください。</li>
+      <li>歩数はGPSで測った距離から計算します(iPhoneの歩数計の数字とは少しちがいます)。</li>
+      <li>位置情報は端末の中にだけ保存し、外部には送りません。地図の画像を読みこむ通信だけ行います。</li>
+      <li>電池を多めに使います。お散歩は大人といっしょに、明るい時間に。</li>
+      <li>はじめに「家のまわりを隠す」設定をすると、家の場所が地図や記録に残りません。</li>
+    </ul>
+  </div>
+  <button class="btn go big" id="introGo">はじめる</button>
+</div></section>
+
+<!-- 勇者をつくる -->
+<section class="screen" id="s-create"><div class="wrap">
+  <h1 class="center" style="margin-top:12px" data-r="勇者{ゆうしゃ}をつくろう"></h1>
+  <div class="gender">
+    <button data-g="boy"><div class="hero"></div>男{おとこ}の子{こ}</button>
+    <button data-g="girl"><div class="hero"></div>女{おんな}の子{こ}</button>
+  </div>
+  <div class="card set-sec">
+    <h2 data-r="名前{なまえ}(6文字{もじ}まで)"></h2>
+    <input class="field" id="nameIn" maxlength="6" placeholder="ゆうしゃ" autocomplete="off">
+  </div>
+  <button class="btn go big" id="createGo" data-r="冒険{ぼうけん}にでる!"></button>
+</div></section>
+
+<!-- ホーム -->
+<section class="screen" id="s-home"><div class="wrap">
+  <div class="row" style="margin-top:4px">
+    <div class="home-title grow">さんぽクエスト</div>
+    <button class="parent-btn" id="toSettings">⚙ おうちの人へ</button>
+  </div>
+  <div class="card hero-box">
+    <div class="hero hero-big" id="homeHero"></div>
+    <div class="hero-name"><span class="lv" id="homeLv"></span><span id="homeName"></span></div>
+    <div class="cls" id="homeCls"></div>
+    <div class="xpline"><div class="row"><span class="grow" data-r="つぎのレベルまで"></span><b id="homeNext"></b></div><div class="bar"><i id="homeBar"></i></div></div>
+    <div class="today"><span data-r="きょうの歩数{ほすう}"></span> <b id="homeToday">0</b><span data-r="歩{ほ}"></span></div>
+  </div>
+  <div id="homeNotice"></div>
+  <button class="btn go big" id="startWalk">🚶 <span data-r="さんぽに出{で}かけよう!"></span></button>
+  <div class="menu">
+    <button id="toMap"><span class="em">🗺️</span>マップ</button>
+    <button id="toEquip"><span class="em">🛡️</span>そうび</button>
+    <button id="toZukan"><span class="em">📖</span>ずかん</button>
+    <button id="toDiary"><span class="em">📅</span><span data-r="日記{にっき}"></span></button>
+  </div>
+</div></section>
+
+<!-- おさんぽ中 -->
+<section class="screen full" id="s-walk">
+  <div class="mapslot" id="walkMap">
+    <div class="banner walk" id="walkBanner"></div>
+    <button class="map-fab" id="walkFollow" style="bottom:12px" aria-label="いまの場所">📍</button>
+    <div class="flash" id="walkFlash"></div>
+  </div>
+  <div class="walk-panel">
+    <div class="walk-stats">
+      <div class="walk-steps"><span id="wSteps">0</span><small data-r="歩{ほ}"></small></div>
+      <div class="walk-km" id="wKm">0.00km</div>
+      <div class="grow"></div>
+      <div class="hero" id="wHero" style="width:36px;height:48px"></div>
+    </div>
+    <div class="gauges">
+      <span id="wLv">Lv.1</span><div class="bar"><i id="wXp"></i></div>
+      <span data-r="たから"></span><div class="bar gold"><i id="wGauge"></i></div>
+    </div>
+    <div class="walk-btns" id="walkBtns"></div>
+  </div>
+</section>
+
+<!-- マップ -->
+<section class="screen full" id="s-map">
+  <div class="mapslot" id="mapMap">
+    <div class="map-top">
+      <button class="back" data-back>←</button>
+      <div class="map-info" id="mapInfo"></div>
+    </div>
+    <button class="map-fab" id="mapHere" style="bottom:calc(var(--bot) + 16px)" aria-label="さいごの場所">📍</button>
+  </div>
+</section>
+
+<!-- そうび -->
+<section class="screen" id="s-equip"><div class="wrap">
+  <div class="topbar"><button class="back" data-back>←</button><h1>そうび</h1></div>
+  <div class="card"><div class="hero equip-hero" id="equipHero"></div></div>
+  <div class="tabs" id="equipTabs"></div>
+  <div class="grid" id="equipGrid"></div>
+</div></section>
+
+<!-- ずかん -->
+<section class="screen" id="s-zukan"><div class="wrap">
+  <div class="topbar"><button class="back" data-back>←</button><h1>ずかん</h1><b id="zukanCount"></b></div>
+  <div id="zukanBody" style="display:flex;flex-direction:column;gap:8px"></div>
+</div></section>
+
+<!-- 日記 -->
+<section class="screen" id="s-diary"><div class="wrap">
+  <div class="topbar"><button class="back" data-back>←</button><h1 data-r="さんぽ日記{にっき}"></h1></div>
+  <div class="totals" id="diaryTotals"></div>
+  <div class="card"><div class="cal-head"><button id="calPrev">‹</button><span id="calTitle"></span><button id="calNext">›</button></div><div class="cal" id="cal"></div></div>
+  <div id="diaryList" style="display:flex;flex-direction:column;gap:8px;padding-bottom:12px"></div>
+</div></section>
+
+<!-- 日記のくわしく -->
+<section class="screen full" id="s-diaryDetail">
+  <div class="mapslot" id="ddMap">
+    <div class="map-top">
+      <button class="back" data-back>←</button>
+      <div class="map-info" id="ddInfo"></div>
+    </div>
+  </div>
+</section>
+
+<!-- おさんぽのまとめ -->
+<section class="screen" id="s-summary"><div class="wrap">
+  <h1 class="center" style="margin-top:12px" data-r="おさんぽ おつかれさま!"></h1>
+  <div class="card hero-box"><div class="hero" id="sumHero" style="width:110px;height:146px"></div></div>
+  <div class="totals" id="sumStats"></div>
+  <div id="sumItems"></div>
+  <div id="sumChest"></div>
+  <button class="btn go" id="sumHome">ホームへ</button>
+</div></section>
+
+<!-- おうちの人へ(設定) -->
+<section class="screen" id="s-settings"><div class="wrap">
+  <div class="topbar"><button class="back" data-back>←</button><h1>おうちの人へ</h1></div>
+
+  <div class="card set-sec">
+    <h2>🏠 家のまわりを隠す</h2>
+    <p>家の場所を登録すると、そのまわりは位置を保存せず、地図のきりも晴れません(歩数は数えます)。スクリーンショットを人に見せても家の場所がわかりません。</p>
+    <p id="homeStatus" style="font-weight:bold"></p>
+    <button class="btn small" id="homeHere">いまの場所を家にする</button>
+    <button class="btn small sub" id="homePick">地図で選ぶ</button>
+    <div><div class="sub-t" style="margin-bottom:6px">隠す範囲(家からの半径)</div><div class="seg" id="homeR"></div></div>
+    <button class="btn small sub" id="homeClear">家の登録を消す</button>
+  </div>
+
+  <div class="card set-sec">
+    <h2>📏 身長(歩はばの計算)</h2>
+    <p>歩数 = 歩いた距離 ÷ 歩はば(身長 × 0.45)</p>
+    <div class="row"><select class="field grow" id="heightSel"></select><span id="strideTxt" class="sub-t"></span></div>
+  </div>
+
+  <div class="card set-sec">
+    <h2>⚙ そのほか</h2>
+    <div class="row"><span class="grow">効果音</span><div class="seg" id="soundSeg" style="width:160px"></div></div>
+    <div class="row"><input class="field grow" id="renameIn" maxlength="6"><button class="btn small" id="renameGo">名前を変える</button></div>
+  </div>
+
+  <div class="card set-sec">
+    <h2>💾 バックアップ</h2>
+    <p>機種変更のときは、ファイルに書き出して新しい端末で読みこんでください。</p>
+    <button class="btn small sub" id="exportBtn">ファイルに書き出す</button>
+    <button class="btn small sub" id="importBtn">ファイルから読みこむ</button>
+    <input type="file" id="importFile" accept="application/json,.json" hidden>
+  </div>
+
+  <div class="card set-sec">
+    <h2>ℹ このアプリについて</h2>
+    <ul>
+      <li>アプリを開いて画面をつけている間だけ記録します。画面が自動で消える場合は、設定 → 画面表示と明るさ → 自動ロック を「なし」にしてください(お散歩のあとは元にもどしてください)。</li>
+      <li>のりもの(時速10km以上)で移動した分は数えません。</li>
+      <li>GPSの精度が悪いときは記録しません。建物の中や高いビルのそばでは数えにくくなります。</li>
+      <li>歩きスマホを防ぐため、歩いている間はたからばこを開けたり、そうびを変えたりできません。</li>
+      <li>地図データ © OpenStreetMap contributors</li>
+    </ul>
+  </div>
+
+  <div class="card set-sec" style="margin-bottom:12px">
+    <h2>🗑 データのやりなおし</h2>
+    <p>勇者・地図・日記がすべて消えます。</p>
+    <button class="btn small ng" id="resetBtn">すべてのデータを消す</button>
+  </div>
+</div></section>
+
+<!-- 家の場所を地図で選ぶ -->
+<section class="screen full" id="s-pick">
+  <div class="mapslot" id="pickMap">
+    <div class="map-top">
+      <button class="back" data-back>←</button>
+      <div class="map-info">地図をタップして家の場所を選んでください</div>
+    </div>
+  </div>
+  <div class="walk-panel"><button class="btn go" id="pickOk" disabled>ここを家にする</button></div>
+</section>
+
+<div id="mapEl"></div>
+<div id="modal"><div class="mbox" id="mbox"></div></div>
+<div id="toast"></div>
+
+<script src="../vendor/leaflet/leaflet.js"></script>
+<script src="items.js"></script>
+<script src="hero.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
