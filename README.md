@@ -24,6 +24,7 @@
 (四神まなびバトルは `https://wsdgg266-lgtm.github.io/my-game/shishin/`)
 (いろいろぬりえは `https://wsdgg266-lgtm.github.io/my-game/nurie/`)
 (なぞモンは `https://wsdgg266-lgtm.github.io/my-game/nazomon/`)
+(さんぽクエストは `https://wsdgg266-lgtm.github.io/my-game/sanpo/`)
 
 ## Vercel で公開する
 
@@ -47,6 +48,7 @@
    - シールアルバム: `https://<プロジェクト名>.vercel.app/seal/`
    - いろいろぬりえ: `https://<プロジェクト名>.vercel.app/nurie/`
    - なぞモン: `https://<プロジェクト名>.vercel.app/nazomon/`
+   - さんぽクエスト: `https://<プロジェクト名>.vercel.app/sanpo/`
    - じしゅ学習ナビ: `https://<プロジェクト名>.vercel.app/jishu/`
 
 以降はデフォルトブランチ(`claude/shopping-reminder-app-7xpyg5`)への push のたびに
@@ -164,6 +166,14 @@ B.LEAGUE・NBA・バスケットボール日本代表の試合日程、結果、
 勝ち負けはなく、2人とも最終形態まで育てたらクリア。なぞなぞは3つのむずかしさで150問、
 モンスターは30系統150体で、ずかんに集められます。詳しくは
 [nazomon/README.md](nazomon/README.md)、仕様は [docs/SPEC-nazomon.md](docs/SPEC-nazomon.md) を見てください。
+
+## 🗺️ 同居アプリ: さんぽクエスト
+
+小学3〜5年生向けのお散歩アプリ「さんぽクエスト」も入っています(`sanpo/` フォルダ)。
+親のスマホで一緒にお散歩すると、歩いた道のまわりだけ本物の地図(OpenStreetMap)の「きり」が晴れていきます。
+歩数で勇者がレベルアップして7段階にクラスチェンジし、たからばこから出る40種の装備で着せかえできます。
+家のまわりは記録に残さない設定つきで、位置情報は端末の外に送りません。詳しくは
+[sanpo/README.md](sanpo/README.md)、仕様は [docs/SPEC-sanpo.md](docs/SPEC-sanpo.md) を見てください。
 
 ## 技術構成
 
