@@ -1,7 +1,112 @@
 {
   "_readme": "日本のバスケットボール関連ニュース。scripts/import-basket.mjs が news-sources.json のRSSから毎日集めます。",
-  "updatedAt": "2026-12-06T00:27:25.231Z",
+  "updatedAt": "2026-12-07T00:32:54.704Z",
   "items": [
+    {
+      "title": "ホークスのルーゲンツ・ドートが左肩を打撲…NBAカップ準決勝への出場可否は不透明",
+      "url": "https://basketballking.jp/news/world/20261207/646996.html",
+      "ts": 1796598751000,
+      "date": "2026-12-07",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "「スーパーマンが帰ってくる」カリーの復帰を心待ちにするウォリアーズの選手たち",
+      "url": "https://basketballking.jp/news/world/20261207/646983.html",
+      "ts": 1796597452000,
+      "date": "2026-12-07",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "「何が起きてもおかしくない」NBAカップ準決勝に向け、テイタムが意気込みを語る",
+      "url": "https://basketballking.jp/news/world/20261207/646981.html",
+      "ts": 1796595930000,
+      "date": "2026-12-07",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "ブレイザーズを破り、NBAカップ準決勝進出のグリズリーズ「僕らが見返してみせる」",
+      "url": "https://basketballking.jp/news/world/20261207/646979.html",
+      "ts": 1796594606000,
+      "date": "2026-12-07",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "長崎が劇的ブザービーターで北海道を下す…残り0秒にミッチェルが逆転3P沈める",
+      "url": "https://basketballking.jp/news/japan/20261206/646973.html",
+      "ts": 1796556696000,
+      "date": "2026-12-06",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "イヒョンジュンが今季2回目のダブルダブル達成…3P4本含む20得点も惜敗",
+      "url": "https://basketballking.jp/news/world/20261206/646968.html",
+      "ts": 1796550445000,
+      "date": "2026-12-06",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "【U18トップリーグ】福岡第一が快勝でグループG優勝…2年ぶりのDiv.1復帰懸け入替戦へ",
+      "url": "https://basketballking.jp/news/japan/20261206/646920.html",
+      "ts": 1796547003000,
+      "date": "2026-12-06",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "【NBA】完全復活を目指すジェイソン・テイタムが後半に躍動、手負いのピストンズを下しセルティックスがNBAカップ準決勝進出",
+      "url": "https://basket-count.com/article/detail/281313",
+      "ts": 1796541617000,
+      "date": "2026-12-06",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "グリズリーズがブレイザーズを下しNBAカップ4強入り…ベンチ出場のスペンサーが躍動",
+      "url": "https://basketballking.jp/news/world/20261206/646903.html",
+      "ts": 1796539268000,
+      "date": "2026-12-06",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "室翔亜「これだけやってきたんだから大丈夫」京都精華学園（京都府）",
+      "url": "https://basket-count.com/article/detail/281306",
+      "ts": 1796536837000,
+      "date": "2026-12-06",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "セルティックスが最大12点差を覆してピストンズ撃破…NBAカップ準決勝へ",
+      "url": "https://basketballking.jp/news/world/20261206/646885.html",
+      "ts": 1796534575000,
+      "date": "2026-12-06",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "通算3000得点達成の原修太が課題も口に…「ここから全試合負けられない」",
+      "url": "https://basketballking.jp/news/japan/20261206/646870.html",
+      "ts": 1796533797000,
+      "date": "2026-12-06",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "鈴木徹太「戦えるようになった」白樺学園（北海道）",
+      "url": "https://basket-count.com/article/detail/281261",
+      "ts": 1796533209000,
+      "date": "2026-12-06",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "【NBA】西地区首位争いを演じるロケッツ、オールNBA級の活躍を続けるアルペレン・シェングンの進化「間違いなくこれまでと違う」",
+      "url": "https://basket-count.com/article/detail/281297",
+      "ts": 1796526016000,
+      "date": "2026-12-06",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "田中柚帆と山川瑠華「バスケも勉強も最後までやりきる」県立富岡東（徳島県）",
+      "url": "https://basket-count.com/article/detail/281257",
+      "ts": 1796522411000,
+      "date": "2026-12-06",
+      "source": "バスケットカウント"
+    },
     {
       "title": "細川新太と増田拓馬「練習から質にこだわる」県立宗像（福岡県）",
       "url": "https://basket-count.com/article/detail/281252",
@@ -24,20 +129,6 @@
       "source": "バスケットカウント"
     },
     {
-      "title": "愛媛のパーカーがBリーグ史上初のキャリア通算1000試合出場！ 45歳誕生日に前人未到の金字塔",
-      "url": "https://basketballking.jp/news/japan/20261205/646843.html",
-      "ts": 1796466117000,
-      "date": "2026-12-05",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "「今夜のことは一生忘れない」…クレイ・トンプソンが通算3P成功数で歴代3位に浮上",
-      "url": "https://basketballking.jp/news/world/20261205/646724.html",
-      "ts": 1796463823000,
-      "date": "2026-12-05",
-      "source": "バスケットボールキング"
-    },
-    {
       "title": "【NBA】控えのアーロン・ウィギンズが第4クォーターだけで18得点の大爆発、ホークスがシクサーズを撃破しNBAカップ準決勝へ進出",
       "url": "https://basket-count.com/article/detail/281265",
       "ts": 1796459796000,
@@ -45,100 +136,9 @@
       "source": "バスケットカウント"
     },
     {
-      "title": "千葉Jのブランドン・ランドルフがBプレミア史上最多53得点…旧B1記録も塗り替える大爆発",
-      "url": "https://basketballking.jp/news/japan/20261205/646789.html",
-      "ts": 1796459460000,
-      "date": "2026-12-05",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "「外国籍3人行っても止められない」「DFが諦める」水戸健史と宇都直輝が語るBリーグ歴代“No.1”選手たち／B MY HERO!",
-      "url": "https://basketballking.jp/news/japan/20261205/646357.html",
-      "ts": 1796457850000,
-      "date": "2026-12-05",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "10-11月の月間最優秀守備選手賞にスパーズのウェンバンヤマ、ホークスのダニエルズが選出",
-      "url": "https://basketballking.jp/news/world/20261205/646367.html",
-      "ts": 1796454118000,
-      "date": "2026-12-05",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "神戸が終盤の逆転劇でA千葉を撃破…前日加入発表のプレイサーがゲームハイの21得点で勝利に貢献",
-      "url": "https://basketballking.jp/news/japan/20261205/646757.html",
-      "ts": 1796453190000,
-      "date": "2026-12-05",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "スパーズがマブスとの打ち合い制しNBAカップ4強…ウェンバンヤマ40得点、フラッグはレブロン以来の快挙",
-      "url": "https://basketballking.jp/news/world/20261205/646729.html",
-      "ts": 1796450555000,
-      "date": "2026-12-05",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "10-11月の月間最優秀コーチ賞にグリズリーズのイサロHC、シクサーズのナースHCが選出",
-      "url": "https://basketballking.jp/news/world/20261205/646364.html",
-      "ts": 1796447563000,
-      "date": "2026-12-05",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "長崎が最大23点差から名古屋Dに大逆転…馬場雄大「勝つことに意味がある」",
-      "url": "https://basketballking.jp/news/%e6%9c%aa%e5%88%86%e9%a1%9e/20261205/646735.html",
-      "ts": 1796443855000,
-      "date": "2026-12-05",
-      "source": "バスケットボールキング"
-    },
-    {
       "title": "福田琉心「目立たない部分でチームに貢献する」県立石川（沖縄県）",
       "url": "https://basket-count.com/article/detail/281233",
       "ts": 1796443229000,
-      "date": "2026-12-05",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "【NBA】右腹斜筋断裂から回復中のステフィン・カリーがウォリアーズの練習に復帰、ペリカンズ戦での戦列復帰が視野に",
-      "url": "https://basket-count.com/article/detail/281246",
-      "ts": 1796441430000,
-      "date": "2026-12-05",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "NBAカップのノックアウトラウンド開始…ホークスが第4Qの反撃でシクサーズを撃破",
-      "url": "https://basketballking.jp/news/world/20261205/646720.html",
-      "ts": 1796440631000,
-      "date": "2026-12-05",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "【NBA】ニックスのジョシュ・ハートがポッドキャストでの発言を謝罪「敬意を欠くステレオタイプを助長してしまった」",
-      "url": "https://basket-count.com/article/detail/281241",
-      "ts": 1796439640000,
-      "date": "2026-12-05",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "舟木綾美乃「やってきたことは間違っていない」酪農学園大学附属とわの森三愛（北海道）",
-      "url": "https://basket-count.com/article/detail/281221",
-      "ts": 1796436014000,
-      "date": "2026-12-05",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "【NBA】ペイサーズのクエントン・ジャクソンが左足骨折で最大3カ月の欠場へ、ハリバートン復帰と入れ替わる形で痛恨の離脱に",
-      "url": "https://basket-count.com/article/detail/281227",
-      "ts": 1796434212000,
-      "date": "2026-12-05",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "【NBA】クレイ・トンプソンがレイ・アレン超えの通算2,974本、NBA歴代3ポイント成功数で3位に浮上「今夜のことは一生忘れない」",
-      "url": "https://basket-count.com/article/detail/281212",
-      "ts": 1796431518000,
       "date": "2026-12-05",
       "source": "バスケットカウント"
     },
@@ -154,20 +154,6 @@
       "url": "https://news.web.nhk/newsweb/na/nd-20261201de84371",
       "ts": 1796110200000,
       "date": "2026-12-01",
-      "source": "NHKニュース(スポーツ)"
-    },
-    {
-      "title": "NBA八村塁 チーム最多19得点もチームは逆転負けで7連敗",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83660",
-      "ts": 1796027572000,
-      "date": "2026-11-30",
-      "source": "NHKニュース(スポーツ)"
-    },
-    {
-      "title": "バスケット男子 カタールに勝ちW杯出場決める 3大会連続",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83396",
-      "ts": 1795984316000,
-      "date": "2026-11-30",
       "source": "NHKニュース(スポーツ)"
     }
   ],
