@@ -1,152 +1,159 @@
 {
   "_readme": "日本のバスケットボール関連ニュース。scripts/import-basket.mjs が news-sources.json のRSSから毎日集めます。",
-  "updatedAt": "2026-12-11T09:22:14.917Z",
+  "updatedAt": "2026-12-12T09:52:04.572Z",
   "items": [
     {
-      "title": "グリズリーズのスチュワートに罰金処分…NBAカップ準決勝での審判への言動が問題に",
-      "url": "https://basketballking.jp/news/world/20261211/647769.html",
-      "ts": 1796980725000,
-      "date": "2026-12-11",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "NBA優勝７度の名脇役が明かす“禁断の移籍”舞台裏「みんな揃って『お前はレイカーだ』と言ってくるような雰囲気」＜DUNKSHOOT＞(THE DIGEST)",
-      "url": "https://news.yahoo.co.jp/articles/89229a059d56191414341b6d9a9c05fe7f0f4468",
-      "ts": 1796979900000,
-      "date": "2026-12-11",
+      "title": "悲願のNBAタイトルへ――ウェンバンヤマの並々ならぬ決意。同僚が証言「ひたむきな姿勢や献身ぶりに驚かされる」＜DUNKSHOOT＞(THE DIGEST)",
+      "url": "https://news.yahoo.co.jp/articles/44f29130b51b85458c2f998a6072fa362ebf5d25",
+      "ts": 1797067800000,
+      "date": "2026-12-12",
       "source": "Yahoo!ニュース(スポーツ)"
     },
     {
-      "title": "スパーズのケルドン・ジョンソンがNBAカップ決勝を欠場…昨季の最優秀シックスマン",
-      "url": "https://basketballking.jp/news/world/20261211/647771.html",
-      "ts": 1796979370000,
-      "date": "2026-12-11",
+      "title": "NBAカップ歴代優勝チーム一覧｜歴代王者・大会MVP【2023~2026】",
+      "url": "https://basketballking.jp/news/world/fixed/647954.html",
+      "ts": 1797065001000,
+      "date": "2026-12-12",
       "source": "バスケットボールキング"
     },
     {
-      "title": "恩師と復帰を目指した場所…テイタム、インディアナの聖地でNBAカップ決勝に臨む",
-      "url": "https://basketballking.jp/news/world/20261211/647767.html",
-      "ts": 1796978203000,
-      "date": "2026-12-11",
+      "title": "【NBA】セルティックスが堅守でスパーズを下しNBAカップ初制覇、MVPのテイタム「TDガーデンの天井はNBA優勝バナーだけの場所」",
+      "url": "https://basket-count.com/article/detail/281949",
+      "ts": 1797064246000,
+      "date": "2026-12-12",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "【インカレ2026男子準決勝】中央大が第4Qの逆転劇で早稲田大撃破…ドラフト候補・坂口大和が21得点",
+      "url": "https://basketballking.jp/news/japan/20261212/647957.html",
+      "ts": 1797063787000,
+      "date": "2026-12-12",
       "source": "バスケットボールキング"
     },
     {
-      "title": "山﨑一渉がミズノとブランドアンバサダー契約…新モデル「CITIUS DRIVE」着用",
-      "url": "https://basketballking.jp/news/japan/20261211/647777.html",
-      "ts": 1796976382000,
-      "date": "2026-12-11",
+      "title": "【ウインターカップ2026】逆襲の東山、中村颯斗＆佐藤久遠「『たとえ100点取られても101点取り返すマインド』は誰も抜けていない」",
+      "url": "https://basket-count.com/article/detail/281420",
+      "ts": 1797062400000,
+      "date": "2026-12-12",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "NBAカップ4代目王者に輝いたセルティックス、大会MVPにはジェイソン・テイタムが選出",
+      "url": "https://basketballking.jp/news/world/20261212/647910.html",
+      "ts": 1797058231000,
+      "date": "2026-12-12",
       "source": "バスケットボールキング"
     },
     {
-      "title": "東地区9位の宇都宮ブレックスに大きな痛手…チーム得点王のトレイ・ケルが負傷離脱",
-      "url": "https://basketballking.jp/news/japan/20261211/647763.html",
-      "ts": 1796971362000,
-      "date": "2026-12-11",
+      "title": "【Bプレミア試合結果まとめ】群馬が10連勝で首位キープ、大浦躍動の琉球は島根を100点ゲームで撃破",
+      "url": "https://basketballking.jp/news/japan/20261212/647928.html",
+      "ts": 1797057386000,
+      "date": "2026-12-12",
       "source": "バスケットボールキング"
+    },
+    {
+      "title": "【YUKIの現在地】河村勇輝のケガは「全治2カ月半〜3カ月」…手術免れ「W杯のチャンスがある安心感が強い」",
+      "url": "https://basketballking.jp/news/japan/20261212/647919.html",
+      "ts": 1797052287000,
+      "date": "2026-12-12",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "静岡が橋本竜馬のIL抹消を発表…ロスター上限に伴い関谷間は特別指定選手（プロ契約）へ変更",
+      "url": "https://basketballking.jp/news/japan/20261212/647915.html",
+      "ts": 1797051017000,
+      "date": "2026-12-12",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "U18日清食品トップリーグ2026 ディビジョン2 グループH（女子）「絶対に優勝できるという気持ちで」延岡学園（宮崎県）",
+      "url": "https://basket-count.com/article/detail/281922",
+      "ts": 1797049819000,
+      "date": "2026-12-12",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "右ヒザ腱障害のため離脱中のケイド・カニングハムが今後少なくとも2週間を欠場",
+      "url": "https://basketballking.jp/news/world/20261212/647886.html",
+      "ts": 1797048026000,
+      "date": "2026-12-12",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "琉球のキーファー・ラベナが脳振盪と診断…9日のアブラ戦で負傷、今季平均11.3得点3.8アシスト",
+      "url": "https://basketballking.jp/news/japan/20261212/647907.html",
+      "ts": 1797047775000,
+      "date": "2026-12-12",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "セルティックスがNBAカップ初優勝… 決勝でスパーズを撃破、4代目王者に輝く",
+      "url": "https://basketballking.jp/news/world/20261212/647884.html",
+      "ts": 1797046636000,
+      "date": "2026-12-12",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "FIBAワールドカップ｜ 女子バスケ・日本代表｜歴代出場メンバー（2002年〜）",
+      "url": "https://basketballking.jp/news/japan/wnational/20261212/389647.html",
+      "ts": 1797046227000,
+      "date": "2026-12-12",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "【NBA】ダンクコンテストの優勝賞品に約1億5000万円相当のレアカードが贈呈へ、スター選手参戦の起爆剤となるか!?",
+      "url": "https://basket-count.com/article/detail/281937",
+      "ts": 1797046227000,
+      "date": "2026-12-12",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "【ウインターカップ2026】夏の雪辱を胸に秘め、冬の祭典に挑む東山の大澤徹也コーチ「冬はやっぱり東山だと思ってもらえるように」",
+      "url": "https://basket-count.com/article/detail/281532",
+      "ts": 1797044400000,
+      "date": "2026-12-12",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "【NBA】50点差の屈辱的大敗を喫したキャバリアーズが緊急ミーティングを実施、ハーデンは「話すより行動を」と危機感露わ",
+      "url": "https://basket-count.com/article/detail/281931",
+      "ts": 1797041720000,
+      "date": "2026-12-12",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "【NBA】セブンティシクサーズが今シーズン初の連敗、手負いのピストンズに完敗しナースHCは「今季最悪のパフォーマンス」と酷評",
+      "url": "https://basket-count.com/article/detail/281926",
+      "ts": 1797039924000,
+      "date": "2026-12-12",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "U18日清食品トップリーグ2026 ディビジョン2 グループA（男子）「何よりプレーするのが楽しかった」開志国際（新潟県）",
+      "url": "https://basket-count.com/article/detail/281915",
+      "ts": 1797039038000,
+      "date": "2026-12-12",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "久我祐仁「試練を乗り越えたい」福岡第一（福岡県）",
+      "url": "https://basket-count.com/article/detail/281910",
+      "ts": 1797037237000,
+      "date": "2026-12-12",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "NBAクリッパーズ 八村塁　16得点もチームは3連敗",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90249",
+      "ts": 1796982874000,
+      "date": "2026-12-11",
+      "source": "NHKニュース(スポーツ)"
     },
     {
       "title": "宇都宮ブレックスのスコアリングリーダー、トレイ・ケルⅢが右第4中手骨骨折でインジュアリーリストへ登録",
       "url": "https://basket-count.com/article/detail/281863",
       "ts": 1796970497000,
       "date": "2026-12-11",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "ペリカンズとネッツがトレード合意か…マーフィーとポーターJr.ら4選手が移籍へ",
-      "url": "https://basketballking.jp/news/world/20261211/647752.html",
-      "ts": 1796969558000,
-      "date": "2026-12-11",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "八村塁が3本の3Pやアリウープなどで16得点…今季2度目の“ダブルダブル”もクリッパーズは3連敗",
-      "url": "https://basketballking.jp/news/world/20261211/647719.html",
-      "ts": 1796969295000,
-      "date": "2026-12-11",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "NBAクリスマスゲームの無料観戦イベントが渋谷で開催…TISSOT協賛、河村勇輝への応援企画も",
-      "url": "https://basketballking.jp/news/world/20261211/647754.html",
-      "ts": 1796969253000,
-      "date": "2026-12-11",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "【NBA】グリズリーズのアイザイア・スチュワートに約900万円の罰金処分、NBAカップ準決勝での退場劇で審判に不適切な言動",
-      "url": "https://basket-count.com/article/detail/281859",
-      "ts": 1796968824000,
-      "date": "2026-12-11",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "Bリーグがドラフト2027コンバインを配信へ…12月17日に公式YouTubeでスクリメージ",
-      "url": "https://basketballking.jp/news/japan/20261211/647747.html",
-      "ts": 1796965772000,
-      "date": "2026-12-11",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "【NBA】スパーズに痛手、昨季シックスマン賞のケルドン・ジョンソンが右ハムストリングの肉離れで数週間離脱へ、NBAカップ決勝は欠場",
-      "url": "https://basket-count.com/article/detail/281854",
-      "ts": 1796964913000,
-      "date": "2026-12-11",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "バスケ用レザー採用の本革財布「TOY」が登場…カラフルな配色と高い収納力を両立",
-      "url": "https://basketballking.jp/news/release/20261211/647736.html",
-      "ts": 1796963877000,
-      "date": "2026-12-11",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "【NBA】ブラッド・スティーブンス編成本部長が古巣へ凱旋、決勝戦を前にテイタムやジョージも特別な思い「彼にふさわしい愛と称賛を」",
-      "url": "https://basket-count.com/article/detail/281845",
-      "ts": 1796959364000,
-      "date": "2026-12-11",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "茨城ロボッツのユースチームでコンプライアンス違反が発覚、リーグはクラブにけん責および制裁金100万円を科す",
-      "url": "https://basket-count.com/article/detail/281826",
-      "ts": 1796959072000,
-      "date": "2026-12-11",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "Bリーグが琉球ゴールデンキングスに制裁、所属ユースチームスタッフによる規約違反のため、けん責および制裁金200万円を科す",
-      "url": "https://basket-count.com/article/detail/281827",
-      "ts": 1796956435000,
-      "date": "2026-12-11",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "シーホース三河のエースキラー、須田侑太郎はチーム哲学＆コーチ陣との絆に感謝「こうして一緒に仕事ができているのは胸熱なこと」",
-      "url": "https://basket-count.com/article/detail/281810",
-      "ts": 1796898489000,
-      "date": "2026-12-10",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "峰杏璃「最後に自分たちのバスケが出せた」中村学園（福岡県）",
-      "url": "https://basket-count.com/article/detail/281805",
-      "ts": 1796895059000,
-      "date": "2026-12-10",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "三遠ネオフェニックスが大阪でプレーしたワース・スミスと短期契約を締結、北郷GM「目標達成に向けて前進し続けなければなりません」",
-      "url": "https://basket-count.com/article/detail/281786",
-      "ts": 1796887762000,
-      "date": "2026-12-10",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "三遠ネオフェニックスに大きな痛手、3ポイントシュート成功率40％超えの津屋一球＆テレンス・デイビスが戦線離脱",
-      "url": "https://basket-count.com/article/detail/281778",
-      "ts": 1796885286000,
-      "date": "2026-12-10",
       "source": "バスケットカウント"
     },
     {

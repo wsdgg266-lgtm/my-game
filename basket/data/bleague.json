@@ -1,6 +1,6 @@
 {
   "_readme": "B.LEAGUE の日程・結果・順位表。scripts/import-basket.mjs が GitHub Actions で毎日更新します。手で直しても構いませんが、次の自動更新で上書きされます。",
-  "updatedAt": "2026-12-11T09:21:43.559Z",
+  "updatedAt": "2026-12-12T09:51:32.384Z",
   "season": "2026-2027",
   "leagueName": "Japanese B1 League",
   "leagueId": "4977",
@@ -201,29 +201,29 @@
       "label": ""
     },
     {
-      "id": "b2589549",
-      "ts": 1796637900000,
-      "dateJst": "2026-12-07",
-      "timeJst": "19:05",
-      "home": "Kobe Storks",
-      "away": "Ibaraki Robots",
-      "hs": 76,
-      "as": 105,
-      "status": "post",
-      "venue": "Glion Arena Kobe",
-      "label": ""
-    },
-    {
-      "id": "b2587117",
-      "ts": 1796983500000,
-      "dateJst": "2026-12-11",
-      "timeJst": "19:05",
-      "home": "Altiri Chiba",
-      "away": "Sendai 89ers",
+      "id": "b2587126",
+      "ts": 1797066300000,
+      "dateJst": "2026-12-12",
+      "timeJst": "18:05",
+      "home": "Hiroshima D",
+      "away": "SeaHorses Mikawa",
       "hs": null,
       "as": null,
       "status": "pre",
-      "venue": "Chiba Port Arena",
+      "venue": "Unknown",
+      "label": ""
+    },
+    {
+      "id": "b2587127",
+      "ts": 1797134700000,
+      "dateJst": "2026-12-13",
+      "timeJst": "13:05",
+      "home": "Nagoya Diamond Dolphins",
+      "away": "Saga Ballooners",
+      "hs": null,
+      "as": null,
+      "status": "pre",
+      "venue": "Aichi Prefectural Gymnasium",
       "label": ""
     }
   ],
