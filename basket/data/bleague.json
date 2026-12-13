@@ -1,6 +1,6 @@
 {
   "_readme": "B.LEAGUE の日程・結果・順位表。scripts/import-basket.mjs が GitHub Actions で毎日更新します。手で直しても構いませんが、次の自動更新で上書きされます。",
-  "updatedAt": "2026-12-12T09:51:32.384Z",
+  "updatedAt": "2026-12-13T07:40:41.984Z",
   "season": "2026-2027",
   "leagueName": "Japanese B1 League",
   "leagueId": "4977",
@@ -201,29 +201,29 @@
       "label": ""
     },
     {
-      "id": "b2587126",
-      "ts": 1797066300000,
-      "dateJst": "2026-12-12",
-      "timeJst": "18:05",
+      "id": "b2589555",
+      "ts": 1797141900000,
+      "dateJst": "2026-12-13",
+      "timeJst": "15:05",
+      "home": "Alvark Tokyo",
+      "away": "Levanga Hokkaido",
+      "hs": null,
+      "as": null,
+      "status": "pre",
+      "venue": "Arena Tachikawa Tachihi",
+      "label": ""
+    },
+    {
+      "id": "b2587135",
+      "ts": 1797149100000,
+      "dateJst": "2026-12-13",
+      "timeJst": "17:05",
       "home": "Hiroshima D",
       "away": "SeaHorses Mikawa",
       "hs": null,
       "as": null,
       "status": "pre",
       "venue": "Unknown",
-      "label": ""
-    },
-    {
-      "id": "b2587127",
-      "ts": 1797134700000,
-      "dateJst": "2026-12-13",
-      "timeJst": "13:05",
-      "home": "Nagoya Diamond Dolphins",
-      "away": "Saga Ballooners",
-      "hs": null,
-      "as": null,
-      "status": "pre",
-      "venue": "Aichi Prefectural Gymnasium",
       "label": ""
     }
   ],
