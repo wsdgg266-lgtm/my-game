@@ -1,27 +1,139 @@
 {
   "_readme": "日本のバスケットボール関連ニュース。scripts/import-basket.mjs が news-sources.json のRSSから毎日集めます。",
-  "updatedAt": "2026-12-14T08:10:45.062Z",
+  "updatedAt": "2026-12-15T14:19:01.932Z",
   "items": [
     {
-      "title": "ダンクコンテスト優勝者に1億円超えのトレカ!? NBAがスター選手の参戦を促す異例の施策(バスケットボールキング)",
-      "url": "https://news.yahoo.co.jp/articles/12dbeeedaa15ec988a08666ff15c73e70a430afb",
-      "ts": 1797235767000,
-      "date": "2026-12-14",
-      "source": "Yahoo!ニュース(スポーツ)"
+      "title": "今季達成が期待されるNBAの大記録を特集…「WEEKLY NBA docomo」最新エピソードが無料公開中",
+      "url": "https://basketballking.jp/news/world/20261215/648430.html",
+      "ts": 1797333039000,
+      "date": "2026-12-15",
+      "source": "バスケットボールキング"
     },
     {
-      "title": "【B.PREMIER：千葉ジェッツ対横浜ビー・コルセアーズ】上向く千葉Jと故障者に苦しむ横浜、連敗脱出を狙う(J SPORTS)",
-      "url": "https://news.yahoo.co.jp/articles/2dbe8119d3dbcc3bebbcbf7543484225f80dcf50",
-      "ts": 1797235200000,
-      "date": "2026-12-14",
-      "source": "Yahoo!ニュース(スポーツ)"
+      "title": "アディダスから河村勇輝のPEモデルが登場…第1弾は高校時代のチームカラー”グリーン”を採用",
+      "url": "https://basketballking.jp/news/release/20261215/648426.html",
+      "ts": 1797332112000,
+      "date": "2026-12-15",
+      "source": "バスケットボールキング"
     },
     {
-      "title": "NBA八村 14得点もチームは延長で敗れ4連敗",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91293",
-      "ts": 1797233340000,
+      "title": "4度目を終えたNBAカップ…2027年決勝戦の開催地候補に名門デューク大のホームが浮上",
+      "url": "https://basketballking.jp/news/world/20261215/648324.html",
+      "ts": 1797329766000,
+      "date": "2026-12-15",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "44歳のアイラ・ブラウンが千葉ジェッツに復帰「まだまだ迫力あるダンクを決めたい」",
+      "url": "https://basketballking.jp/news/japan/20261215/648411.html",
+      "ts": 1797328792000,
+      "date": "2026-12-15",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "アルバルク東京と東洋大学が育成で連携…コーチ派遣やユース選手の進路支援を推進",
+      "url": "https://basketballking.jp/news/japan/20261215/648360.html",
+      "ts": 1797326460000,
+      "date": "2026-12-15",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "予想いらずのバスケくじ『DUNK10』に初めて1等が誕生、当せん金は約1億3千万円！",
+      "url": "https://basket-count.com/article/detail/282163",
+      "ts": 1797323445000,
+      "date": "2026-12-15",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "【ウインターカップ2026】ぶつかり合い成長した東海大学付属福岡の内田弓愛と豊田麻莉「日本一を取って最高の結果で恩返しします」",
+      "url": "https://basket-count.com/article/detail/281879",
+      "ts": 1797321600000,
+      "date": "2026-12-15",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "Bリーグドラフト2027の志望届提出期間が終了…現役高校生含む102名エントリー、ユース優先交渉権行使なし",
+      "url": "https://basketballking.jp/news/japan/20261215/648346.html",
+      "ts": 1797319939000,
+      "date": "2026-12-15",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "苦難が続く千葉ジェッツ、ウィリアムス ニカが全治6〜8週間の右ハムストリングス筋損傷のためインジュアリーリスト入り",
+      "url": "https://basket-count.com/article/detail/282156",
+      "ts": 1797315969000,
+      "date": "2026-12-15",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "千葉JがウィリアムスニカをIL登録…右ハムストリングス筋損傷で全治6～8週間",
+      "url": "https://basketballking.jp/news/japan/20261215/648344.html",
+      "ts": 1797315945000,
+      "date": "2026-12-15",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "クーパー・フラッグが10代では史上3人目の快挙…レブロン超えのNBA新記録も達成",
+      "url": "https://basketballking.jp/news/world/20261215/648321.html",
+      "ts": 1797314809000,
+      "date": "2026-12-15",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "【12月15日更新】一覧「Bリーグドラフト2027」志望届提出選手リスト…指名候補選手のポジション・身長・出身校・成績",
+      "url": "https://basketballking.jp/news/japan/fixed/634331.html",
+      "ts": 1797314492000,
+      "date": "2026-12-15",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "Bリーグオールスターに&TEAM、CANDY TUNEらゲスト出演…nobodyknows+もライブ披露",
+      "url": "https://basketballking.jp/news/japan/20261215/648326.html",
+      "ts": 1797314288000,
+      "date": "2026-12-15",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "韓国でBリーグ初の主催イベント『B.LEAGUE Pop Up Zone in Seoul』を実施、ヤン ジェミンも登場し3日間で約5,000名が来場",
+      "url": "https://basket-count.com/article/detail/282149",
+      "ts": 1797313106000,
+      "date": "2026-12-15",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "U18日清食品トップリーグ2026 ディビジョン2 グループG（女子）「大阪の強さを見せ付けたい」 樟蔭（大阪府）",
+      "url": "https://basket-count.com/article/detail/282139",
+      "ts": 1797309025000,
+      "date": "2026-12-15",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "杉本蒼太「与えられた時間で自分のプレーを出す」東海大学付属諏訪（長野県）",
+      "url": "https://basket-count.com/article/detail/282134",
+      "ts": 1797305138000,
+      "date": "2026-12-15",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "【ウインターカップ2026】2冠を狙う東海大学付属福岡の宮﨑優介コーチ、『気合いと根性』からの脱却「流れを読めるようになっている」",
+      "url": "https://basket-count.com/article/detail/281321",
+      "ts": 1797303600000,
+      "date": "2026-12-15",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "八村塁主宰の次世代育成プロジェクト『BLACK SAMURAI』が「HEROs AWARD 2026」を受賞「僕自身も挑戦を続けます」",
+      "url": "https://basket-count.com/article/detail/282114",
+      "ts": 1797296424000,
+      "date": "2026-12-15",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "【インカレ2026】東京医療保健大を連覇に導いた後藤音羽の覚悟「今年は自分が勝たせる、エースとしてチームを引っ張る思いを持って」",
+      "url": "https://basket-count.com/article/detail/282073",
+      "ts": 1797237381000,
       "date": "2026-12-14",
-      "source": "NHKニュース(スポーツ)"
+      "source": "バスケットカウント"
     },
     {
       "title": "【第11週試合結果】大阪エヴェッサが開幕戦以来となる白星で連敗を19でストップ、群馬クレインサンダーズが勝率で東地区1位と並ぶ",
@@ -29,146 +141,6 @@
       "ts": 1797231884000,
       "date": "2026-12-14",
       "source": "バスケットカウント"
-    },
-    {
-      "title": "秋田がリード・トラビスとの契約解除を発表…今季Bリーグ復帰するもケガで退団",
-      "url": "https://basketballking.jp/news/japan/20261214/648208.html",
-      "ts": 1797231074000,
-      "date": "2026-12-14",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "新潟のデビン・オリバーが2試合連続トリプルダブル「昨日が初めて」連日の快記録達成",
-      "url": "https://basketballking.jp/news/japan/20261214/648206.html",
-      "ts": 1797230681000,
-      "date": "2026-12-14",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "【12月14日更新】一覧「Bリーグドラフト2027」志望届提出選手リスト…指名候補選手のポジション・身長・出身校・成績",
-      "url": "https://basketballking.jp/news/japan/fixed/634331.html",
-      "ts": 1797229232000,
-      "date": "2026-12-14",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "『SPACE JAM』公開30周年記念…メディコム・トイからジョーダンのフィギュアやベアブリックが登場",
-      "url": "https://basketballking.jp/news/world/20261214/648189.html",
-      "ts": 1797228034000,
-      "date": "2026-12-14",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "秋田ノーザンハピネッツがリード・トラビスとの契約を解除、開幕直前に合流も腰椎椎間関節骨挫傷で出場は9試合に留まる",
-      "url": "https://basket-count.com/article/detail/282030",
-      "ts": 1797221738000,
-      "date": "2026-12-14",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "【12月13日のBプレミア結果】仙台が8連勝で東地区首位浮上…大阪は連敗19でストップ",
-      "url": "https://basketballking.jp/news/japan/20261214/648180.html",
-      "ts": 1797219971000,
-      "date": "2026-12-14",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "八村塁がOTの同点弾など14得点8リバウンド…クリッパーズは24点リードを守れず延長戦で惜敗",
-      "url": "https://basketballking.jp/news/world/20261214/648183.html",
-      "ts": 1797219484000,
-      "date": "2026-12-14",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "【ウインターカップ2026】3連覇を目指す福岡大学附属大濠の3年生コンビ、永善元希＆廣田翼「タスクフォーカスを意識しています」",
-      "url": "https://basket-count.com/article/detail/280753",
-      "ts": 1797219034000,
-      "date": "2026-12-14",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "「うまくいっていることに飽きてはいけない」3連敗のブレイザーズ、指揮官がコメント",
-      "url": "https://basketballking.jp/news/world/20261214/648174.html",
-      "ts": 1797217624000,
-      "date": "2026-12-14",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "第九回データで読むWINNER〜第9週振り返り〜【PR】Promoted by スポーツくじWINNER",
-      "url": "https://basket-count.com/article/detail/282007",
-      "ts": 1797217214000,
-      "date": "2026-12-14",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "ニックスに勝利のヒート…ヤニス、勝負所の3ポイントに「自信を持って打つだけ」",
-      "url": "https://basketballking.jp/news/world/20261214/648177.html",
-      "ts": 1797216470000,
-      "date": "2026-12-14",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "ネッツ移籍のプール、ミシガン大の旧友ワグナーとの再会を語る「すごく居心地がいい」",
-      "url": "https://basketballking.jp/news/world/20261214/648170.html",
-      "ts": 1797213187000,
-      "date": "2026-12-14",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "【インカレ2026】大学バスケ頂上決戦が終幕、男子は東海大が4年ぶりV、女子は東京医療保健大が連覇を達成",
-      "url": "https://basket-count.com/article/detail/281995",
-      "ts": 1797211351000,
-      "date": "2026-12-14",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "インカレ2026男子は東海大が優勝…Bドラフト候補の轟琉維がMVP、次回は佐賀開催",
-      "url": "https://basketballking.jp/news/japan/20261213/648161.html",
-      "ts": 1797162092000,
-      "date": "2026-12-13",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "【NBA】強豪相手に1勝6敗と苦戦が続く昨季王者のニックス、指揮官マイク・ブラウンは悲観せず「最終的には解決策を見つけられる」",
-      "url": "https://basket-count.com/article/detail/281987",
-      "ts": 1797153321000,
-      "date": "2026-12-13",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "【NBA】ホーム4連敗のキャバリアーズに地元ファンから容赦ないブーイング、ドノバン・ミッチェルは決意「必ず乗り越えてみせる」",
-      "url": "https://basket-count.com/article/detail/281981",
-      "ts": 1797150637000,
-      "date": "2026-12-13",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "【ウインターカップ2026】福岡大学附属大濠の白谷柱誠ジャックと平良孔龍が胸に秘める勝利の方程式「受け身にならず攻め気で臨む」",
-      "url": "https://basket-count.com/article/detail/281084",
-      "ts": 1797148800000,
-      "date": "2026-12-13",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "【ウインターカップ2026】絶対的な優勝候補でも気負わず、福岡大学附属大濠の片峯聡太コーチ「トロージャンズの完成形を見せる」",
-      "url": "https://basket-count.com/article/detail/281819",
-      "ts": 1797130800000,
-      "date": "2026-12-13",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "【インカレ2026】中央大学のエース坂口大和、2試合連続20得点以上で決勝に導くも「自分的にはあまり納得がいっていないです」",
-      "url": "https://basket-count.com/article/detail/281975",
-      "ts": 1797129589000,
-      "date": "2026-12-13",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "NBAクリッパーズ 八村塁　16得点もチームは3連敗",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90249",
-      "ts": 1796982874000,
-      "date": "2026-12-11",
-      "source": "NHKニュース(スポーツ)"
     }
   ],
   "note": "",

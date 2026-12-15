@@ -1,6 +1,6 @@
 {
   "_readme": "NBAでプレーする日本出身選手。ESPN の各チームロスターから出身地が日本の選手を抽出したもの。scripts/import-basket.mjs が更新します。",
-  "updatedAt": "2026-12-14T08:10:35.165Z",
+  "updatedAt": "2026-12-15T14:18:50.407Z",
   "players": [
     {
       "id": "4066648",
@@ -9,12 +9,12 @@
       "teamAbbr": "LAC",
       "pos": "F",
       "stats": {
-        "games": "20",
-        "fgPct": "44.5",
+        "games": "21",
+        "fgPct": "44.9",
         "ppg": "14.4",
-        "rpg": "6.2",
-        "apg": "1.8",
-        "mpg": "30.1"
+        "rpg": "6.3",
+        "apg": "1.7",
+        "mpg": "30.2"
       }
     }
   ],
