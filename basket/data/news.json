@@ -1,7 +1,98 @@
 {
   "_readme": "日本のバスケットボール関連ニュース。scripts/import-basket.mjs が news-sources.json のRSSから毎日集めます。",
-  "updatedAt": "2026-12-15T14:19:01.932Z",
+  "updatedAt": "2026-12-16T08:46:43.590Z",
   "items": [
+    {
+      "title": "元日本代表の木下博之氏と共同開発…バスケ練習器具「FUN-FUNブロッカー」12月中旬に発売",
+      "url": "https://basketballking.jp/news/%e6%9c%aa%e5%88%86%e9%a1%9e/20261216/648550.html",
+      "ts": 1797407710000,
+      "date": "2026-12-16",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "バスケくじ「DUNK10」で初の1等誕生…約1億3601万円が2口、収益はスポーツ振興に",
+      "url": "https://basketballking.jp/news/release/20261216/648538.html",
+      "ts": 1797406042000,
+      "date": "2026-12-16",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "桜花学園の竹内みやが富士通、勝部璃子はトヨタ自動車へ、Wリーグがアーリーエントリーの34名を発表",
+      "url": "https://basket-count.com/article/detail/282270",
+      "ts": 1797402610000,
+      "date": "2026-12-16",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "アディダスがハーデンのシグネチャー最新作『HARDEN VOL 11』発売…機能とデザインを組み合わせたモデル",
+      "url": "https://basketballking.jp/news/release/20261216/648466.html",
+      "ts": 1797399991000,
+      "date": "2026-12-16",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "Bワン福島が白鴎大出身ディオップとの契約満了を発表…Bプレミア仙台に練習生として再加入",
+      "url": "https://basketballking.jp/news/japan/20261216/648462.html",
+      "ts": 1797393951000,
+      "date": "2026-12-16",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "Wリーグアーリーエントリー34名発表…桜花学園から竹内みやが富士通、勝部璃子がトヨタ自動車へ",
+      "url": "https://basketballking.jp/news/japan/20261216/648451.html",
+      "ts": 1797393406000,
+      "date": "2026-12-16",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "『Bリーグドラフト2027』の志望届受付が終了、提出者は昨年とほぼ同数の102名で確定",
+      "url": "https://basket-count.com/article/detail/282255",
+      "ts": 1797391831000,
+      "date": "2026-12-16",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "イヒョンジュンが3ポイント3本含む13得点を記録…今季平均14.6得点、3P成功率45.6%に",
+      "url": "https://basketballking.jp/news/world/20261216/648446.html",
+      "ts": 1797391796000,
+      "date": "2026-12-16",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "ラメロ・ボールが新天地ティンバーウルブズへの「スムーズな」適応を語る、相棒エドワーズは「生き別れの兄弟」",
+      "url": "https://basket-count.com/article/detail/282262",
+      "ts": 1797390959000,
+      "date": "2026-12-16",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "福岡第一、東山、桜花学園など参戦…U18トップリーグ2027入替戦の組み合わせ決定",
+      "url": "https://basketballking.jp/news/japan/20261216/648448.html",
+      "ts": 1797390480000,
+      "date": "2026-12-16",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "◎は8戦全て的中。では点差は？279試合の点差分布と「2連戦」で読む年末のB.PREMIER【PR】Promoted by スポーツくじWINNER",
+      "url": "https://basket-count.com/article/detail/282235",
+      "ts": 1797390000000,
+      "date": "2026-12-16",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "U18日清食品トップリーグ2026 ディビジョン2 グループC（女子）「コートに立つ責任」を追い求めて 京都両洋（京都府）",
+      "url": "https://basket-count.com/article/detail/282249",
+      "ts": 1797381021000,
+      "date": "2026-12-16",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "U18日清食品トップリーグ2026 ディビジョン2 グループF（男子）「チーム全体の底上げに繋がった」 京都精華学園（京都府）",
+      "url": "https://basket-count.com/article/detail/282144",
+      "ts": 1797375618000,
+      "date": "2026-12-16",
+      "source": "バスケットカウント"
+    },
     {
       "title": "今季達成が期待されるNBAの大記録を特集…「WEEKLY NBA docomo」最新エピソードが無料公開中",
       "url": "https://basketballking.jp/news/world/20261215/648430.html",
@@ -24,20 +115,6 @@
       "source": "バスケットボールキング"
     },
     {
-      "title": "44歳のアイラ・ブラウンが千葉ジェッツに復帰「まだまだ迫力あるダンクを決めたい」",
-      "url": "https://basketballking.jp/news/japan/20261215/648411.html",
-      "ts": 1797328792000,
-      "date": "2026-12-15",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "アルバルク東京と東洋大学が育成で連携…コーチ派遣やユース選手の進路支援を推進",
-      "url": "https://basketballking.jp/news/japan/20261215/648360.html",
-      "ts": 1797326460000,
-      "date": "2026-12-15",
-      "source": "バスケットボールキング"
-    },
-    {
       "title": "予想いらずのバスケくじ『DUNK10』に初めて1等が誕生、当せん金は約1億3千万円！",
       "url": "https://basket-count.com/article/detail/282163",
       "ts": 1797323445000,
@@ -52,46 +129,11 @@
       "source": "バスケットカウント"
     },
     {
-      "title": "Bリーグドラフト2027の志望届提出期間が終了…現役高校生含む102名エントリー、ユース優先交渉権行使なし",
-      "url": "https://basketballking.jp/news/japan/20261215/648346.html",
-      "ts": 1797319939000,
-      "date": "2026-12-15",
-      "source": "バスケットボールキング"
-    },
-    {
       "title": "苦難が続く千葉ジェッツ、ウィリアムス ニカが全治6〜8週間の右ハムストリングス筋損傷のためインジュアリーリスト入り",
       "url": "https://basket-count.com/article/detail/282156",
       "ts": 1797315969000,
       "date": "2026-12-15",
       "source": "バスケットカウント"
-    },
-    {
-      "title": "千葉JがウィリアムスニカをIL登録…右ハムストリングス筋損傷で全治6～8週間",
-      "url": "https://basketballking.jp/news/japan/20261215/648344.html",
-      "ts": 1797315945000,
-      "date": "2026-12-15",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "クーパー・フラッグが10代では史上3人目の快挙…レブロン超えのNBA新記録も達成",
-      "url": "https://basketballking.jp/news/world/20261215/648321.html",
-      "ts": 1797314809000,
-      "date": "2026-12-15",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "【12月15日更新】一覧「Bリーグドラフト2027」志望届提出選手リスト…指名候補選手のポジション・身長・出身校・成績",
-      "url": "https://basketballking.jp/news/japan/fixed/634331.html",
-      "ts": 1797314492000,
-      "date": "2026-12-15",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "Bリーグオールスターに&TEAM、CANDY TUNEらゲスト出演…nobodyknows+もライブ披露",
-      "url": "https://basketballking.jp/news/japan/20261215/648326.html",
-      "ts": 1797314288000,
-      "date": "2026-12-15",
-      "source": "バスケットボールキング"
     },
     {
       "title": "韓国でBリーグ初の主催イベント『B.LEAGUE Pop Up Zone in Seoul』を実施、ヤン ジェミンも登場し3日間で約5,000名が来場",
@@ -101,46 +143,18 @@
       "source": "バスケットカウント"
     },
     {
-      "title": "U18日清食品トップリーグ2026 ディビジョン2 グループG（女子）「大阪の強さを見せ付けたい」 樟蔭（大阪府）",
-      "url": "https://basket-count.com/article/detail/282139",
-      "ts": 1797309025000,
-      "date": "2026-12-15",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "杉本蒼太「与えられた時間で自分のプレーを出す」東海大学付属諏訪（長野県）",
-      "url": "https://basket-count.com/article/detail/282134",
-      "ts": 1797305138000,
-      "date": "2026-12-15",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "【ウインターカップ2026】2冠を狙う東海大学付属福岡の宮﨑優介コーチ、『気合いと根性』からの脱却「流れを読めるようになっている」",
-      "url": "https://basket-count.com/article/detail/281321",
-      "ts": 1797303600000,
-      "date": "2026-12-15",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "八村塁主宰の次世代育成プロジェクト『BLACK SAMURAI』が「HEROs AWARD 2026」を受賞「僕自身も挑戦を続けます」",
-      "url": "https://basket-count.com/article/detail/282114",
-      "ts": 1797296424000,
-      "date": "2026-12-15",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "【インカレ2026】東京医療保健大を連覇に導いた後藤音羽の覚悟「今年は自分が勝たせる、エースとしてチームを引っ張る思いを持って」",
-      "url": "https://basket-count.com/article/detail/282073",
-      "ts": 1797237381000,
+      "title": "NBA八村 14得点もチームは延長で敗れ4連敗",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91293",
+      "ts": 1797233340000,
       "date": "2026-12-14",
-      "source": "バスケットカウント"
+      "source": "NHKニュース(スポーツ)"
     },
     {
-      "title": "【第11週試合結果】大阪エヴェッサが開幕戦以来となる白星で連敗を19でストップ、群馬クレインサンダーズが勝率で東地区1位と並ぶ",
-      "url": "https://basket-count.com/article/detail/282051",
-      "ts": 1797231884000,
-      "date": "2026-12-14",
-      "source": "バスケットカウント"
+      "title": "NBAクリッパーズ 八村塁　16得点もチームは3連敗",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90249",
+      "ts": 1796982874000,
+      "date": "2026-12-11",
+      "source": "NHKニュース(スポーツ)"
     }
   ],
   "note": "",
