@@ -1,10 +1,31 @@
 {
   "_readme": "日本のバスケットボール関連ニュース。scripts/import-basket.mjs が news-sources.json のRSSから毎日集めます。",
-  "updatedAt": "2026-12-16T08:46:43.590Z",
+  "updatedAt": "2026-12-17T00:31:25.571Z",
   "items": [
     {
+      "title": "福田佳也「一つでも多く勝つことに集中したい」山梨学院（山梨県）",
+      "url": "https://basket-count.com/article/detail/282293",
+      "ts": 1797462040000,
+      "date": "2026-12-17",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "【NBA】試合終盤の小競り合いでニコラ・ヨキッチとジャ・モラントが同時退場、ナゲッツはブレイザーズを下して2連勝",
+      "url": "https://basket-count.com/article/detail/282286",
+      "ts": 1797412986000,
+      "date": "2026-12-16",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "日本経由しNBA再挑戦…イヒョンジュン「すべての出来事には理由がある」長崎や韓国代表の仲間にも言及",
+      "url": "https://basketballking.jp/news/world/20261216/648510.html",
+      "ts": 1797411647000,
+      "date": "2026-12-16",
+      "source": "バスケットボールキング"
+    },
+    {
       "title": "元日本代表の木下博之氏と共同開発…バスケ練習器具「FUN-FUNブロッカー」12月中旬に発売",
-      "url": "https://basketballking.jp/news/%e6%9c%aa%e5%88%86%e9%a1%9e/20261216/648550.html",
+      "url": "https://basketballking.jp/news/release/20261216/648550.html",
       "ts": 1797407710000,
       "date": "2026-12-16",
       "source": "バスケットボールキング"
@@ -108,13 +129,6 @@
       "source": "バスケットボールキング"
     },
     {
-      "title": "4度目を終えたNBAカップ…2027年決勝戦の開催地候補に名門デューク大のホームが浮上",
-      "url": "https://basketballking.jp/news/world/20261215/648324.html",
-      "ts": 1797329766000,
-      "date": "2026-12-15",
-      "source": "バスケットボールキング"
-    },
-    {
       "title": "予想いらずのバスケくじ『DUNK10』に初めて1等が誕生、当せん金は約1億3千万円！",
       "url": "https://basket-count.com/article/detail/282163",
       "ts": 1797323445000,
@@ -125,20 +139,6 @@
       "title": "【ウインターカップ2026】ぶつかり合い成長した東海大学付属福岡の内田弓愛と豊田麻莉「日本一を取って最高の結果で恩返しします」",
       "url": "https://basket-count.com/article/detail/281879",
       "ts": 1797321600000,
-      "date": "2026-12-15",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "苦難が続く千葉ジェッツ、ウィリアムス ニカが全治6〜8週間の右ハムストリングス筋損傷のためインジュアリーリスト入り",
-      "url": "https://basket-count.com/article/detail/282156",
-      "ts": 1797315969000,
-      "date": "2026-12-15",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "韓国でBリーグ初の主催イベント『B.LEAGUE Pop Up Zone in Seoul』を実施、ヤン ジェミンも登場し3日間で約5,000名が来場",
-      "url": "https://basket-count.com/article/detail/282149",
-      "ts": 1797313106000,
       "date": "2026-12-15",
       "source": "バスケットカウント"
     },
