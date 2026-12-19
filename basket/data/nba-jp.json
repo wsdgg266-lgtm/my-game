@@ -1,6 +1,6 @@
 {
   "_readme": "NBAでプレーする日本出身選手。ESPN の各チームロスターから出身地が日本の選手を抽出したもの。scripts/import-basket.mjs が更新します。",
-  "updatedAt": "2026-12-18T22:19:37.298Z",
+  "updatedAt": "2026-12-19T21:36:29.285Z",
   "players": [
     {
       "id": "4066648",
