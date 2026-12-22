@@ -1,6 +1,6 @@
 {
   "_readme": "NBAでプレーする日本出身選手。ESPN の各チームロスターから出身地が日本の選手を抽出したもの。scripts/import-basket.mjs が更新します。",
-  "updatedAt": "2026-12-22T00:57:44.631Z",
+  "updatedAt": "2026-12-22T23:27:56.502Z",
   "players": [
     {
       "id": "4066648",
@@ -9,12 +9,12 @@
       "teamAbbr": "DEN",
       "pos": "F",
       "stats": {
-        "games": "23",
-        "fgPct": "44.3",
-        "ppg": "13.8",
-        "rpg": "6.2",
+        "games": "24",
+        "fgPct": "45.1",
+        "ppg": "14.2",
+        "rpg": "6.1",
         "apg": "1.6",
-        "mpg": "29.9"
+        "mpg": "29.6"
       }
     }
   ],

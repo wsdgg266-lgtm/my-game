@@ -1,48 +1,160 @@
 {
   "_readme": "日本のバスケットボール関連ニュース。scripts/import-basket.mjs が news-sources.json のRSSから毎日集めます。",
-  "updatedAt": "2026-12-22T00:57:54.951Z",
+  "updatedAt": "2026-12-22T23:28:06.130Z",
   "items": [
     {
-      "title": "【高校バスケ】スタメン5人全員が世代別日本代表経験者！新潟・開志国際、絶対王者に挑む(テレ朝POST)",
-      "url": "https://news.yahoo.co.jp/articles/0b53f5857b3153bca991cafba3aa9b7bd8cd0d74",
-      "ts": 1797899408000,
-      "date": "2026-12-22",
+      "title": "ナイジェリアのバスケ女子がどハマりした日本の飲食店　故郷の味とは「全然違う」も「1年中食べられる」――Wリーグ富士通テミトペ(THE ANSWER)",
+      "url": "https://news.yahoo.co.jp/articles/c753f1c6095c1214c2bddf57ee1062787f7dbc94",
+      "ts": 1797981240000,
+      "date": "2026-12-23",
       "source": "Yahoo!ニュース(スポーツ)"
     },
     {
-      "title": "ナイキがデュラントとの生涯契約を即時解除…競合リーグへの投資で19年の関係に終止符",
-      "url": "https://basketballking.jp/news/world/20261222/649259.html",
-      "ts": 1797895998000,
+      "title": "「なんで怒られてる？」バスケ留学生が困惑した日本文化　来日10年でいまだに苦手な“国民食”――Wリーグ富士通テミトペ(THE ANSWER)",
+      "url": "https://news.yahoo.co.jp/articles/03dca213032b19d2a5282bddaf3167400b75dced",
+      "ts": 1797981180000,
+      "date": "2026-12-23",
+      "source": "Yahoo!ニュース(スポーツ)"
+    },
+    {
+      "title": "高1で来日から10年…今も日本で戦うバスケ留学生　仲間と歌ったEXILE、「地震の国」が第2の故郷になるまで――Wリーグ富士通テミトペ(THE ANSWER)",
+      "url": "https://news.yahoo.co.jp/articles/cfc20fa611f602cf36e84d175676d37fa8fec6ae",
+      "ts": 1797981120000,
+      "date": "2026-12-23",
+      "source": "Yahoo!ニュース(スポーツ)"
+    },
+    {
+      "title": "八村塁がサッポロ黒ラベル「大人エレベーター」第51弾に登場…妻夫木聡と28歳の大人像を語る",
+      "url": "https://basketballking.jp/news/world/20261223/649371.html",
+      "ts": 1797951602000,
+      "date": "2026-12-23",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "世界的キャンプでも規格外の存在感…精華女子高2年のアイシャ「まだ取り組むべきことがたくさんある」",
+      "url": "https://basketballking.jp/news/japan/20261222/645802.html",
+      "ts": 1797942605000,
       "date": "2026-12-22",
       "source": "バスケットボールキング"
     },
     {
-      "title": "【ウインターカップ女子注目】京都精華「絶対的司令塔が本格復帰…夏の女王が冬の日本一奪還を狙う」",
-      "url": "https://basketballking.jp/news/japan/20261222/649230.html",
-      "ts": 1797892238000,
+      "title": "【メンバー】「ウインターカップ2026」女子出場60チームの登録選手一覧",
+      "url": "https://basketballking.jp/news/japan/fixed/649337.html",
+      "ts": 1797940810000,
       "date": "2026-12-22",
       "source": "バスケットボールキング"
     },
     {
-      "title": "なぜプロスポーツチームが「こども食堂」を運営するのか…Bプレミア秋田が示す“勝敗だけじゃない”あり方",
-      "url": "https://basketballking.jp/news/japan/20261221/649229.html",
-      "ts": 1797854445000,
-      "date": "2026-12-21",
+      "title": "2027年のFIBA殿堂入りメンバーが発表…カーメロやジノビリらレジェンドたちが選出",
+      "url": "https://basketballking.jp/news/world/20261222/649274.html",
+      "ts": 1797938606000,
+      "date": "2026-12-22",
       "source": "バスケットボールキング"
     },
     {
-      "title": "WNBAの女王 エイジャ・ウィルソンが妊娠とバム・アデバヨとの婚約を発表…出会いは東京五輪",
-      "url": "https://basketballking.jp/news/world/20261221/649103.html",
-      "ts": 1797847849000,
-      "date": "2026-12-21",
+      "title": "【メンバー】「ウインターカップ2026」男子出場60チームの登録選手一覧",
+      "url": "https://basketballking.jp/news/japan/fixed/649328.html",
+      "ts": 1797936943000,
+      "date": "2026-12-22",
       "source": "バスケットボールキング"
     },
     {
-      "title": "Bリーグ公式アンバサダー「&TEAM」が群馬のホームゲームに来場…ハーフタイムにゲストトークを予定",
-      "url": "https://basketballking.jp/news/japan/20261221/649213.html",
-      "ts": 1797846782000,
-      "date": "2026-12-21",
+      "title": "12月23日にウインターカップ2026が開幕…福岡第一vs土浦日大など初日から強豪校が激突",
+      "url": "https://basketballking.jp/news/japan/20261222/649347.html",
+      "ts": 1797936263000,
+      "date": "2026-12-22",
       "source": "バスケットボールキング"
+    },
+    {
+      "title": "今夏FAで移籍したレブロンが米人気バスケットボールサイトで2026年に最も検索された選手に",
+      "url": "https://basketballking.jp/news/world/20261222/647579.html",
+      "ts": 1797935815000,
+      "date": "2026-12-22",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "2026年版の“25歳未満の選手たちトップ25”でスパーズの3選手が7位以内にランクイン",
+      "url": "https://basketballking.jp/news/world/20261222/647664.html",
+      "ts": 1797933160000,
+      "date": "2026-12-22",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "12月21日「世界バスケットボールデー」…ドンチッチらNBA選手が次世代を支援",
+      "url": "https://basketballking.jp/news/world/20261222/649325.html",
+      "ts": 1797931237000,
+      "date": "2026-12-22",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "“負けず嫌い”の元NBAフォワード…横浜BC・アイザイア・リバースが語るキオクとミライ【TOBI»RUSH】",
+      "url": "https://basketballking.jp/news/tobirush/20261222/649293.html",
+      "ts": 1797930045000,
+      "date": "2026-12-22",
+      "source": "バスケットボールキング"
+    },
+    {
+      "title": "NBA八村 古巣相手にチーム最多23得点 移籍後初勝利",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95797",
+      "ts": 1797927660000,
+      "date": "2026-12-22",
+      "source": "NHKニュース(スポーツ)"
+    },
+    {
+      "title": "【ウインターカップ2026】福岡第一で成長を続ける久我祐仁と宮城昊河「激しいディフェンスから素早い速攻を生かして必ず優勝します」",
+      "url": "https://basket-count.com/article/detail/282003",
+      "ts": 1797926400000,
+      "date": "2026-12-22",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "熊本ヴォルターズが遠山向人とのヘッドコーチ契約を終了、2021-22シーズンよりアシスタントコーチとして熊本に加入",
+      "url": "https://basket-count.com/article/detail/282813",
+      "ts": 1797922155000,
+      "date": "2026-12-22",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "【ウインターカップ2026】福岡第一が目指す日本一高校生らしいバスケット、井手口孝コーチ「いい加減な努力だったら結果は伴わない」",
+      "url": "https://basket-count.com/article/detail/281891",
+      "ts": 1797919200000,
+      "date": "2026-12-22",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "【NBA】忍者×バスケでグローバル進出『NINJA BASKETBALL ARMY』がウォリアーズのホームゲームでハーフタイムショーを実施",
+      "url": "https://basket-count.com/article/detail/282800",
+      "ts": 1797912038000,
+      "date": "2026-12-22",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "【ウインターカップ2026】四日市メリノール学院の稲垣愛コーチ「優勝を目指すからといって人間形成を後回しにする考えはありません」",
+      "url": "https://basket-count.com/article/detail/282486",
+      "ts": 1797908446000,
+      "date": "2026-12-22",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "平良宗龍（開志国際 2025年卒）が振り返るU18日清食品リーグ「自分たちが変わるきっかけになった」",
+      "url": "https://basket-count.com/article/detail/282786",
+      "ts": 1797906651000,
+      "date": "2026-12-22",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "【ウインターカップ2026】23日の試合スケジュール＆対戦カード一覧、男子は福岡第一と土浦日本大学の実力校対決が1回戦で実現！",
+      "url": "https://basket-count.com/article/detail/282783",
+      "ts": 1797904861000,
+      "date": "2026-12-22",
+      "source": "バスケットカウント"
+    },
+    {
+      "title": "白石弥桜（桜花学園 2025年卒）と東口紅愛（東海大学付属福岡 2026年卒）が振り返るU18日清食品リーグ「チーム一丸で走りきる」",
+      "url": "https://basket-count.com/article/detail/282780",
+      "ts": 1797903026000,
+      "date": "2026-12-22",
+      "source": "バスケットカウント"
     },
     {
       "title": "仙台89ERSを陰に日向に支える渡辺翔太、先輩たちから継承するリーダーの在り方「培ってきたものを受け継ぎ、繋いでいきたい」",
@@ -52,100 +164,9 @@
       "source": "バスケットカウント"
     },
     {
-      "title": "昨季の新人王、マブスのクーパー・フラッグが10代にNBA史上有数の数字をマーク",
-      "url": "https://basketballking.jp/news/world/20261221/649113.html",
-      "ts": 1797845587000,
-      "date": "2026-12-21",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "caseplayから選べるBリーグマスコットのスマホケースが登場…180以上の機種に対応",
-      "url": "https://basketballking.jp/news/japan/20261221/649201.html",
-      "ts": 1797844494000,
-      "date": "2026-12-21",
-      "source": "バスケットボールキング"
-    },
-    {
       "title": "【ウインターカップ2026】初の冬の女王獲得へ、精華女子の内八重智夏&谷山憩「インターハイ予選に負けたことがチームの原動力に」",
       "url": "https://basket-count.com/article/detail/282358",
       "ts": 1797840900000,
-      "date": "2026-12-21",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "京急川崎駅の副駅名称が「川崎ブレイブサンダース駅」に…新アリーナ開業へコラボ始動",
-      "url": "https://basketballking.jp/news/japan/20261221/649191.html",
-      "ts": 1797840202000,
-      "date": "2026-12-21",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "【SoftBank ウインターカップ2026】高校生初のドラフト志望・本田蕗以擁する福大大濠は3連覇なるか。初日から好カード続出",
-      "url": "https://basket-count.com/article/detail/282681",
-      "ts": 1797840000000,
-      "date": "2026-12-21",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "群馬クレインサンダーズのトレイ・ジョーンズが左腓腹筋損傷でインジュアリーリストに登録、エースが長期離脱へ",
-      "url": "https://basket-count.com/article/detail/282748",
-      "ts": 1797839624000,
-      "date": "2026-12-21",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "宇都宮ブレックスがフレイジャーをIL登録…巻き返し図るなか主力離脱続くアクシデント",
-      "url": "https://basketballking.jp/news/japan/20261221/649187.html",
-      "ts": 1797838302000,
-      "date": "2026-12-21",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "横浜ビー・コルセアーズがジェームズ・ベルとの契約を解除「クラブが私にしてくれたすべてのことに感謝しています」",
-      "url": "https://basket-count.com/article/detail/282675",
-      "ts": 1797837870000,
-      "date": "2026-12-21",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "元サッカー日本代表・柿谷曜一朗氏が桜花学園で特別セミナー…全国優勝73回の名門に経験伝授",
-      "url": "https://basketballking.jp/news/japan/20261221/649179.html",
-      "ts": 1797836898000,
-      "date": "2026-12-21",
-      "source": "バスケットボールキング"
-    },
-    {
-      "title": "BリーグがJR東海『推し旅』とのコラボレーションをスタート、東海道新幹線に乗ってオリジナル動画や乗車特典を楽しもう",
-      "url": "https://basket-count.com/article/detail/282659",
-      "ts": 1797826990000,
-      "date": "2026-12-21",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "『Bリーグオールスター2027』はオンコートアクティビティも満載、選手とファンがともに挑戦するシューティングチャレンジなどを実施",
-      "url": "https://basket-count.com/article/detail/282646",
-      "ts": 1797824218000,
-      "date": "2026-12-21",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "【ウインターカップ2026】代表経験を惜しみなく伝える精華女子の大上晴司コーチ「福岡県の女子ももっと注目してもらえるように」",
-      "url": "https://basket-count.com/article/detail/282380",
-      "ts": 1797822900000,
-      "date": "2026-12-21",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "第十回データで読むWINNER〜第10週振り返り〜【PR】Promoted by スポーツくじWINNER",
-      "url": "https://basket-count.com/article/detail/282638",
-      "ts": 1797822000000,
-      "date": "2026-12-21",
-      "source": "バスケットカウント"
-    },
-    {
-      "title": "【NBA】トレイルブレイザーズとペイサーズがプレシーズンゲームで激突、2027年10月にマカオで『NBA China Games 2027』を開催",
-      "url": "https://basket-count.com/article/detail/282619",
-      "ts": 1797818852000,
       "date": "2026-12-21",
       "source": "バスケットカウント"
     },
