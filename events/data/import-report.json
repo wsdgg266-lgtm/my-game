@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-25T22:21:29.302Z",
+  "ranAt": "2026-12-26T21:19:12.933Z",
   "imported": 0,
   "changed": false,
   "log": [
@@ -7,6 +7,46 @@
       "source": "BODIK(全国横断カタログ)",
       "level": "info",
       "msg": "データセット 40件"
+    },
+    {
+      "source": "BODIK(全国横断カタログ)",
+      "level": "warn",
+      "msg": "多久市　イベント一覧: 読めませんでした (This operation was aborted)"
+    },
+    {
+      "source": "BODIK(全国横断カタログ)",
+      "level": "warn",
+      "msg": "S03_イベント一覧: 読めませんでした (This operation was aborted)"
+    },
+    {
+      "source": "BODIK(全国横断カタログ)",
+      "level": "warn",
+      "msg": "肝付町　イベント一覧: 読めませんでした (This operation was aborted)"
+    },
+    {
+      "source": "BODIK(全国横断カタログ)",
+      "level": "warn",
+      "msg": "垂水市　イベント一覧: 読めませんでした (This operation was aborted)"
+    },
+    {
+      "source": "BODIK(全国横断カタログ)",
+      "level": "warn",
+      "msg": "益城町イベント一覧: 読めませんでした (This operation was aborted)"
+    },
+    {
+      "source": "BODIK(全国横断カタログ)",
+      "level": "warn",
+      "msg": "玄海町　イベント一覧: 読めませんでした (This operation was aborted)"
+    },
+    {
+      "source": "BODIK(全国横断カタログ)",
+      "level": "warn",
+      "msg": "宮崎市のイベント一覧: 読めませんでした (This operation was aborted)"
+    },
+    {
+      "source": "BODIK(全国横断カタログ)",
+      "level": "warn",
+      "msg": "志布志市　イベント一覧: 読めませんでした (This operation was aborted)"
     },
     {
       "source": "京都府・市町村オープンデータポータル",
