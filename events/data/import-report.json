@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-30T23:36:26.596Z",
+  "ranAt": "2026-12-31T23:00:20.256Z",
   "imported": 0,
   "changed": false,
   "log": [
@@ -7,11 +7,6 @@
       "source": "BODIK(全国横断カタログ)",
       "level": "info",
       "msg": "データセット 40件"
-    },
-    {
-      "source": "BODIK(全国横断カタログ)",
-      "level": "warn",
-      "msg": "イベント一覧: 読めませんでした (fetch failed)"
     },
     {
       "source": "京都府・市町村オープンデータポータル",
